@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" role="img" aria-labelledby="printerTitle">
+  <title id="printerTitle">口袋照片打印机产品插画</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#dce5e8"/>
+      <stop offset="1" stop-color="#c9d7dc"/>
+    </linearGradient>
+    <linearGradient id="body" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#faf7ee"/>
+      <stop offset="1" stop-color="#ded8ca"/>
+    </linearGradient>
+    <linearGradient id="photo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#b9d3cf"/>
+      <stop offset=".5" stop-color="#ecc5a9"/>
+      <stop offset="1" stop-color="#e28b70"/>
+    </linearGradient>
+    <filter id="shadow" x="-40%" y="-40%" width="180%" height="220%">
+      <feDropShadow dx="0" dy="18" stdDeviation="15" flood-color="#344a4e" flood-opacity=".2"/>
+    </filter>
+  </defs>
+  <rect width="480" height="300" fill="url(#bg)"/>
+  <circle cx="398" cy="58" r="104" fill="#eef5f4" opacity=".6"/>
+  <path d="M52 78c32-24 62-34 99-38" fill="none" stroke="#fbffff" stroke-width="1.5" opacity=".7"/>
+  <path d="M46 235c43 16 88 21 131 18" fill="none" stroke="#a7b7ba" stroke-width="1.4" opacity=".55"/>
+  <ellipse cx="251" cy="251" rx="139" ry="17" fill="#647a7e" opacity=".17"/>
+
+  <g transform="rotate(4 240 143)" filter="url(#shadow)">
+    <rect x="198" y="39" width="140" height="155" rx="8" fill="#f8f4ea"/>
+    <rect x="209" y="50" width="118" height="126" rx="4" fill="url(#photo)"/>
+    <circle cx="302" cy="77" r="18" fill="#f7d8ad" opacity=".75"/>
+    <path d="M209 141c18-26 37-38 59-36 22 3 36 22 59 35v36H209z" fill="#688b80" opacity=".9"/>
+    <path d="M209 157c12-13 23-17 34-12 12 6 17 16 31 17 18 1 29-14 53-10v24H209z" fill="#3d625c" opacity=".88"/>
+    <path d="M198 167h140" stroke="#d1caba" stroke-width="1.5" opacity=".9"/>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="140" y="148" width="200" height="94" rx="25" fill="url(#body)"/>
+    <rect x="140" y="148" width="200" height="94" rx="25" fill="none" stroke="#c9c1b1" stroke-width="1.2"/>
+    <rect x="159" y="163" width="52" height="8" rx="4" fill="#d6cebd"/>
+    <circle cx="208" cy="206" r="12" fill="#3b3b35"/>
+    <circle cx="208" cy="206" r="5" fill="#8e9d99"/>
+    <circle cx="272" cy="206" r="4" fill="#9d9788"/>
+    <rect x="289" y="192" width="31" height="8" rx="4" fill="#c5bcab"/>
+  </g>
+  <circle cx="106" cy="184" r="5" fill="#d07c5a"/>
+  <path d="M122 155v20M112 165h20" stroke="#f8fbfb" stroke-width="1.6" stroke-linecap="round" opacity=".8"/>
+</svg>

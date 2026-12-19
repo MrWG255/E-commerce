@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Ad Studio: turn a product signal into channel-ready campaign drafts." data-i18n-attr="content:ads.meta_desc">
+  <title data-i18n="ads.title">Ad Studio · Auto E-commerce</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/styles.css">
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('autoec-theme');
+        document.documentElement.dataset.theme = saved === 'dark' ? 'dark' : 'light';
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="common.skip_link">Skip to content</a>
+
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="index.html" aria-label="Auto E-commerce">
+        <svg class="brand-logo" aria-hidden="true"><use href="assets/icons.svg#logo"></use></svg>
+        <span class="brand-sub">E-COMMERCE</span>
+      </a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="index.html" data-i18n="common.nav_overview">Overview</a>
+        <a href="discover.html" data-i18n="common.nav_discover">Trend Radar</a>
+        <a href="ads.html" aria-current="page" data-i18n="common.nav_ads">Ad Studio</a>
+        <a href="accounts.html" data-i18n="common.nav_accounts">Connections</a>
+        <a href="data.html" data-i18n="common.nav_data">Monthly Data</a>
+      </nav>
+      <div class="header-actions">
+        <span class="demo-pill" data-i18n="common.demo_pill">Demo</span>
+        <button class="lang-toggle" type="button" data-lang-toggle aria-label="Switch language"><span data-lang-label>中文</span></button>
+        <button class="icon-button theme-toggle" type="button" data-theme-toggle aria-label="Switch to dark mode">
+          <svg class="icon icon-sun" aria-hidden="true"><use href="assets/icons.svg#i-sun"></use></svg>
+          <svg class="icon icon-moon" aria-hidden="true"><use href="assets/icons.svg#i-moon"></use></svg>
+        </button>
+        <span class="avatar" role="img" aria-label="User">A</span>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="shell">
+      <section class="page-hero ads-page-hero" aria-labelledby="ads-title">
+        <div class="hero-main">
+          <p class="eyebrow" data-i18n="ads.hero_eyebrow">Ad Studio · campaign builder</p>
+          <h1 id="ads-title" data-i18n-html="ads.hero_title">Turn a signal into<br class="mobile-break">a campaign.</h1>
+          <p class="page-sub" data-i18n="ads.hero_sub">Pick a digital offer, sharpen its promise and generate useful drafts for every channel. Everything stays editable until you approve it.</p>
+        </div>
+        <div class="page-hero-side">
+          <strong data-i18n="ads.hero_side_strong">Draft workspace</strong><br>
+          <span data-i18n="ads.hero_side_note">Nothing publishes without your approval</span>
+        </div>
+      </section>
+
+      <section class="campaign-layout" aria-label="Campaign builder">
+        <aside class="campaign-picker" aria-labelledby="campaign-picker-title">
+          <div class="campaign-picker-head">
+            <div>
+              <p class="eyebrow" data-i18n="ads.pick_eyebrow">Product signal</p>
+              <h2 id="campaign-picker-title" data-i18n="ads.pick_title">Choose an offer to promote</h2>
+            </div>
+            <span class="pill pill-accent" data-i18n="ads.pick_pill">Digital first</span>
+          </div>
+          <p class="campaign-picker-sub" data-i18n="ads.pick_sub">These offers have a clear problem, a short path to value and no inventory to hold.</p>
+          <div class="campaign-list" data-campaign-list></div>
+          <div class="campaign-insight">
+            <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-spark"></use></svg>
+            <p><strong data-i18n="ads.pick_insight_strong">Why this matters</strong><span data-i18n="ads.pick_insight_body">Digital products can be tested with a landing page and a small audience before you build a larger operation.</span></p>
+          </div>
+        </aside>
+
+        <section class="campaign-workspace" aria-labelledby="brief-title">
+          <div class="workspace-head">
+            <div>
+              <p class="eyebrow" data-i18n="ads.brief_eyebrow">Campaign brief</p>
+              <h2 id="brief-title" data-i18n="ads.brief_title">Give the writer a clear starting point</h2>
+            </div>
+            <span class="pill pill-good" data-i18n="ads.brief_pill">Ready to draft</span>
+          </div>
+
+          <div class="brief-product">
+            <div class="brief-product-icon" aria-hidden="true"><svg class="icon"><use href="assets/icons.svg#i-wand"></use></svg></div>
+            <div><strong data-product-name>FocusFlow AI meeting notes</strong><span data-product-category>AI productivity · SaaS</span></div>
+            <span class="brief-signal" data-product-signal>+184% signal</span>
+          </div>
+
+          <form class="brief-form" data-brief-form>
+            <div class="brief-grid">
+              <label class="field field-wide"><span data-i18n="ads.field_name">Product name</span><input name="name" maxlength="80" data-product-input="name" required></label>
+              <label class="field"><span data-i18n="ads.field_audience">Audience</span><input name="audience" maxlength="160" data-product-input="audience" required></label>
+              <label class="field"><span data-i18n="ads.field_tone">Tone</span><select name="tone" data-product-input="tone"><option value="friendly" data-i18n="ads.tone_friendly">Warm and practical</option><option value="direct" data-i18n="ads.tone_direct">Clear and direct</option><option value="professional" data-i18n="ads.tone_professional">Polished and professional</option></select></label>
+              <label class="field field-wide"><span data-i18n="ads.field_benefits">Promise and proof</span><textarea name="benefits" rows="3" maxlength="700" data-product-input="benefits" required></textarea><small data-i18n="ads.field_benefits_hint">Use concrete benefits. Avoid unsupported superlatives.</small></label>
+              <label class="field"><span data-i18n="ads.field_angle">Story angle</span><select name="angle" data-product-input="angle"><option value="problem" data-i18n="ads.angle_problem">Start with the pain point</option><option value="example" data-i18n="ads.angle_example">Show a real use case</option><option value="benefit" data-i18n="ads.angle_benefit">Lead with the outcome</option></select></label>
+              <label class="field"><span data-i18n="ads.field_experience">Voice and experience</span><select name="experience" data-product-input="experience"><option value="first_person" data-i18n="ads.experience_first_person">First-person scenario</option><option value="brand_voice" data-i18n="ads.experience_brand">Brand voice</option></select><small data-i18n="ads.field_experience_hint">The first-person option creates a proposed scenario. Verify it before publishing.</small></label>
+              <label class="field"><span data-i18n="ads.field_offer">Offer or next step</span><input name="offer" maxlength="100" data-product-input="offer"><small data-i18n="ads.field_offer_hint">Optional. Leave blank if you are still testing.</small></label>
+            </div>
+            <div class="brief-actions">
+              <button class="btn btn-accent" type="submit"><span data-i18n="ads.generate_btn">Generate campaign</span><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-wand"></use></svg></button>
+              <button class="btn btn-outline" type="button" data-load-example data-i18n="ads.example_btn">Load example</button>
+              <span class="brief-status" role="status" aria-live="polite" data-brief-status data-i18n="ads.brief_status">Local draft ready to edit</span>
+            </div>
+          </form>
+
+          <div class="guardrail-row">
+            <span><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-shield"></use></svg><span data-i18n="ads.guardrail_claims">Claims stay inside your brief</span></span>
+            <span><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-clock"></use></svg><span data-i18n="ads.guardrail_approval">Approval required before publishing</span></span>
+            <span class="ai-availability" data-ai-availability><span class="status-dot" aria-hidden="true"></span><span data-ai-label data-i18n="ads.guardrail_connect">Connect DeepSeek in Connections for model drafts</span></span>
+          </div>
+          <details class="prompt-preview">
+            <summary><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-spark"></use></svg><span data-i18n="ads.prompt_title">See the prompt plan</span></summary>
+            <p data-i18n="ads.prompt_sub">Auto turns your brief into a focused prompt before sending it to DeepSeek.</p>
+            <code data-prompt-preview></code>
+          </details>
+        </section>
+      </section>
+
+      <section class="drafts-section section" aria-labelledby="drafts-title">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow" data-i18n="ads.drafts_eyebrow">Campaign drafts</p>
+            <h2 id="drafts-title" data-i18n="ads.drafts_title">One brief, four useful outputs</h2>
+            <p data-i18n="ads.drafts_sub">Use the short formats for discovery and the longer format to answer the question behind the trend.</p>
+          </div>
+          <div class="section-side">
+            <span class="pill"><span class="dot" aria-hidden="true"></span><span data-i18n="ads.drafts_pill">Editable before publish</span></span>
+          </div>
+        </div>
+
+        <div class="drafts-grid">
+          <div class="draft-tabs" role="tablist" aria-label="Draft formats">
+            <button class="draft-tab is-active" type="button" role="tab" aria-selected="true" data-draft-tab="note"><span class="mini-tile tile-xhs" aria-hidden="true">X</span><span data-i18n="ads.draft_note">Social post</span></button>
+            <button class="draft-tab" type="button" role="tab" aria-selected="false" data-draft-tab="video"><span class="mini-tile tile-douyin" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-music"></use></svg></span><span data-i18n="ads.draft_video">Short video</span></button>
+            <button class="draft-tab" type="button" role="tab" aria-selected="false" data-draft-tab="blog"><span class="mini-tile tile-blog" aria-hidden="true">B</span><span data-i18n="ads.draft_blog">SEO blog</span></button>
+            <button class="draft-tab" type="button" role="tab" aria-selected="false" data-draft-tab="listing"><span class="mini-tile tile-taobao" aria-hidden="true">T</span><span data-i18n="ads.draft_listing">Product listing</span></button>
+          </div>
+
+          <article class="draft-editor" data-draft-editor aria-label="Draft editor">
+            <div class="draft-editor-head">
+              <div><span class="draft-format-label" data-draft-format-label>Social post</span><span class="draft-edited" data-i18n="ads.draft_edited">Draft · editable</span></div>
+              <button class="copy-btn" type="button" data-copy-draft><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-bookmark"></use></svg><span data-i18n="ads.copy_btn">Copy text</span></button>
+            </div>
+            <label class="draft-title-field"><span data-i18n="ads.draft_title_label">Title</span><input data-draft-title maxlength="140"></label>
+            <label class="draft-body-field"><span data-i18n="ads.draft_body_label">Body</span><textarea data-draft-body rows="12" maxlength="12000"></textarea></label>
+            <div class="draft-footer"><span data-draft-count>0 characters</span><button class="btn btn-dark btn-small" type="button" data-save-draft><span data-i18n="ads.save_btn">Save draft</span><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-check"></use></svg></button></div>
+          </article>
+
+          <aside class="draft-preview">
+            <div class="preview-top"><p class="eyebrow" data-i18n="ads.preview_eyebrow">Quality check</p><span class="pill pill-good" data-i18n="ads.preview_ready">Ready to review</span></div>
+            <h3 data-preview-title>Specific promise, clear next step</h3>
+            <p data-preview-body>Good campaign copy makes the reader understand who the offer helps, what changes and what to do next.</p>
+            <div class="preview-checks">
+              <span><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-check"></use></svg><span data-i18n="ads.check_audience">Names a real audience</span></span>
+              <span><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-check"></use></svg><span data-i18n="ads.check_claim">Uses a checkable claim</span></span>
+              <span><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-check"></use></svg><span data-i18n="ads.check_action">Ends with one clear action</span></span>
+            </div>
+            <div class="preview-tip"><strong data-i18n="ads.preview_tip_label">Editor tip</strong><span data-preview-tip>Keep the first sentence close to the customer's problem.</span></div>
+          </aside>
+        </div>
+      </section>
+
+      <section class="activation-band" aria-labelledby="activation-title">
+        <div class="activation-copy">
+          <p class="eyebrow" data-i18n="ads.activate_eyebrow">From draft to demand</p>
+          <h2 id="activation-title" data-i18n="ads.activate_title">Approve the message, then choose where it goes.</h2>
+          <p data-i18n="ads.activate_body">Connect a store or landing page when the offer is ready. Publishing stays behind an explicit approval step.</p>
+        </div>
+        <div class="activation-steps">
+          <div><span>01</span><strong data-i18n="ads.activate_step1">Review the draft</strong><small data-i18n="ads.activate_step1_sub">Edit the words and proof</small></div>
+          <div><span>02</span><strong data-i18n="ads.activate_step2">Connect a destination</strong><small data-i18n="ads.activate_step2_sub">Store, checkout or waitlist</small></div>
+          <div><span>03</span><strong data-i18n="ads.activate_step3">Publish with approval</strong><small data-i18n="ads.activate_step3_sub">Keep the final say</small></div>
+        </div>
+        <div class="cta-actions">
+          <a class="btn btn-dark" href="accounts.html" data-i18n="ads.activate_btn">Connect a destination</a>
+          <a class="btn btn-outline" href="data.html" data-i18n="ads.activate_data_btn">Review performance</a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <div>
+        <div class="footer-brand">
+          <svg class="brand-logo brand-logo-sm" aria-hidden="true"><use href="assets/icons.svg#logo"></use></svg>
+          <strong data-i18n="common.footer_tagline">Auto E-commerce · turn trends into sales, automatically</strong>
+        </div>
+        <nav class="footer-nav" aria-label="Footer navigation">
+          <a href="index.html" data-i18n="common.nav_overview">Overview</a>
+          <a href="discover.html" data-i18n="common.nav_discover">Trend Radar</a>
+          <a href="ads.html" data-i18n="common.nav_ads">Ad Studio</a>
+          <a href="accounts.html" data-i18n="common.nav_accounts">Connections</a>
+          <a href="data.html" data-i18n="common.nav_data">Monthly Data</a>
+        </nav>
+      </div>
+      <p class="footer-note" data-i18n="common.footer_note">This is a demo. Products, data, accounts and orders are examples; buttons do not perform real actions.</p>
+    </div>
+  </footer>
+  <script src="assets/i18n.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>

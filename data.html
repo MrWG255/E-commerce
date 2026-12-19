@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Monthly Data: this month's revenue, order sources and best sellers." data-i18n-attr="content:data.meta_desc">
+  <title data-i18n="data.title">Monthly Data · Auto E-commerce</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/styles.css">
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('autoec-theme');
+        var theme = saved === 'dark' ? 'dark' : 'light';
+        document.documentElement.dataset.theme = theme;
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="common.skip_link">Skip to content</a>
+
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="index.html" aria-label="Auto E-commerce">
+        <svg class="brand-logo" aria-hidden="true"><use href="assets/icons.svg#logo"></use></svg>
+        <span class="brand-sub">E-COMMERCE</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="index.html" data-i18n="common.nav_overview">Overview</a>
+        <a href="discover.html" data-i18n="common.nav_discover">Trend Radar</a>
+        <a href="ads.html" data-i18n="common.nav_ads">Ad Studio</a>
+        <a href="accounts.html" data-i18n="common.nav_accounts">Connections</a>
+        <a href="data.html" aria-current="page" data-i18n="common.nav_data">Monthly Data</a>
+      </nav>
+
+      <div class="header-actions">
+        <span class="demo-pill" data-i18n="common.demo_pill">Demo</span>
+        <button class="lang-toggle" type="button" data-lang-toggle aria-label="Switch language"><span data-lang-label>中文</span></button>
+        <button class="icon-button theme-toggle" type="button" data-theme-toggle aria-label="Switch to dark mode">
+          <svg class="icon icon-sun" aria-hidden="true"><use href="assets/icons.svg#i-sun"></use></svg>
+          <svg class="icon icon-moon" aria-hidden="true"><use href="assets/icons.svg#i-moon"></use></svg>
+        </button>
+        <span class="avatar" role="img" aria-label="User">A</span>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="shell">
+      <section class="data-hero" aria-labelledby="data-title">
+        <div>
+          <p class="eyebrow" data-i18n="data.hero_eyebrow">Monthly data · demo</p>
+          <h1 id="data-title"><span data-i18n="data.hero_lead">This month, sold</span><span class="hero-figure" data-i18n="data.hero_figure">¥128,640</span></h1>
+          <div class="data-sub">
+            <span data-i18n="data.hero_date">Dec 1 — Dec 12</span>
+            <span class="sep" aria-hidden="true"></span>
+            <span class="delta-good">
+              <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-trend"></use></svg>
+              <span data-i18n="data.hero_delta">32.6% above last month</span>
+            </span>
+            <span class="sep" aria-hidden="true"></span>
+            <span data-i18n="data.hero_updated">Updated to Dec 12, 14:30</span>
+          </div>
+        </div>
+
+        <aside class="hero-aside" aria-label="Two highlights this month">
+          <div class="hero-aside-row">
+            <span data-i18n="data.aside1_label">Biggest day</span>
+            <strong data-i18n="data.aside1_strong">Dec 12 · Sat</strong>
+            <em data-i18n="data.aside1_value">¥14,740</em>
+          </div>
+          <div class="hero-aside-row">
+            <span data-i18n="data.aside2_label">Top seller</span>
+            <strong data-i18n="common.products.earbuds.name">Open-ear earbuds</strong>
+            <em data-i18n="data.aside2_value">332 units</em>
+          </div>
+        </aside>
+      </section>
+
+      <section class="kpi-row" aria-label="This month's key numbers">
+        <div class="kpi">
+          <div class="kpi-label"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-bag"></use></svg><span data-i18n="data.kpi1_label">Sold</span></div>
+          <p class="kpi-value" data-i18n="data.kpi1_value">1,284 units</p>
+          <p class="kpi-delta"><b data-i18n="data.kpi1_delta">+18.2%</b><span data-i18n="data.kpi_note">vs last month</span></p>
+        </div>
+        <div class="kpi">
+          <div class="kpi-label"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-spark"></use></svg><span data-i18n="data.kpi2_label">Ads seen</span></div>
+          <p class="kpi-value" data-i18n="data.kpi2_value">86,420</p>
+          <p class="kpi-delta"><b data-i18n="data.kpi2_delta">+41.3%</b><span data-i18n="data.kpi_note">vs last month</span></p>
+        </div>
+        <div class="kpi">
+          <div class="kpi-label"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-trend"></use></svg><span data-i18n="data.kpi3_label">Click-to-buy rate</span></div>
+          <p class="kpi-value" data-i18n="data.kpi3_value">1.5%</p>
+          <p class="kpi-delta"><b data-i18n="data.kpi3_delta">+0.2 pts</b><span data-i18n="data.kpi_note">vs last month</span></p>
+        </div>
+        <div class="kpi">
+          <div class="kpi-label"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-chart"></use></svg><span data-i18n="data.kpi4_label">Net profit</span></div>
+          <p class="kpi-value" data-i18n="data.kpi4_value">¥43,210</p>
+          <p class="kpi-delta"><b data-i18n="data.kpi4_delta">+27.6%</b><span data-i18n="data.kpi_note">vs last month</span></p>
+        </div>
+      </section>
+
+      <div class="scope-row" aria-label="Data scope">
+        <span class="scope-pill">
+          <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-clock"></use></svg>
+          <span data-i18n="data.scope_date">Dec 1 — Dec 12</span>
+        </span>
+        <span class="scope-pill" data-i18n="data.scope_compare">Compare: last month</span>
+        <span class="scope-note" data-i18n="data.scope_note">Demo data · hover or focus the charts to inspect</span>
+      </div>
+
+      <section class="chart-grid" aria-label="Monthly trend and sources">
+        <article class="chart-card">
+          <div class="chart-head">
+            <div>
+              <h2 data-i18n="data.chart1_title">Revenue per day</h2>
+              <p data-i18n="data.chart1_sub">Dec 1 — 12 · in yuan</p>
+            </div>
+            <button class="chart-toggle" type="button" data-table-toggle="sales" aria-expanded="false" aria-controls="salesTable">
+              <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-table"></use></svg>
+              <span data-toggle-label data-i18n="data.chart1_toggle_table">View numbers</span>
+            </button>
+          </div>
+
+          <div class="chart-stage" data-sales-chart data-table-stage="sales"></div>
+          <div class="data-table-wrap" id="salesTable" data-table-panel="sales" hidden></div>
+
+          <p class="chart-note"><span class="key-line" aria-hidden="true"></span><span data-i18n="data.chart1_note">Dashed line is last month's daily average ¥8,100, for reference.</span></p>
+        </article>
+
+        <article class="chart-card">
+          <div class="chart-head">
+            <div>
+              <h2 data-i18n="data.chart2_title">Where orders come from</h2>
+              <p data-i18n="data.chart2_sub">Sorted by units sold · 1,284 orders</p>
+            </div>
+            <button class="chart-toggle" type="button" data-table-toggle="channels" aria-expanded="false" aria-controls="channelsTable">
+              <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-table"></use></svg>
+              <span data-toggle-label data-i18n="data.chart2_toggle_table">View numbers</span>
+            </button>
+          </div>
+
+          <div class="chart-stage" data-table-stage="channels">
+            <div class="channel-chart" data-channel-chart></div>
+            <div class="channel-total">
+              <span><span data-i18n="data.chart2_total_label">Total sold</span> <strong data-i18n="data.chart2_total_value">1,284 orders</strong></span>
+              <span><span data-i18n="data.chart2_share_label">Douyin Shop takes</span> <strong data-i18n="data.chart2_share_value">47.7%</strong></span>
+            </div>
+          </div>
+          <div class="data-table-wrap" id="channelsTable" data-table-panel="channels" hidden></div>
+
+          <p class="chart-note" data-i18n="data.chart2_note">Douyin Shop is this month's biggest source; the Xiaohongshu store is growing fastest.</p>
+        </article>
+      </section>
+
+      <section class="rankings" aria-labelledby="rankings-title">
+        <div class="rankings-head">
+          <div>
+            <h2 id="rankings-title" data-i18n="data.rank_title">Top 5 products this month</h2>
+            <p data-i18n="data.rank_sub">Sorted by units sold · Dec 1 — 12</p>
+          </div>
+          <span class="pill" data-i18n="data.rank_pill">Top 5 make up 88.4% of revenue</span>
+        </div>
+
+        <div class="table-scroll">
+          <table class="rank-table">
+            <thead>
+              <tr>
+                <th scope="col" data-i18n="data.rank_th_product">Product</th>
+                <th scope="col" data-i18n="data.rank_th_source">Where it trended</th>
+                <th scope="col" class="num" data-i18n="data.rank_th_sold">Sold</th>
+                <th scope="col" class="num" data-i18n="data.rank_th_revenue">Revenue</th>
+                <th scope="col" class="num" data-i18n="data.rank_th_heat">Heat change</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>
+                  <div class="rank-product">
+                    <img src="assets/earbuds.svg" alt="">
+                    <div><strong data-i18n="common.products.earbuds.name">Open-ear earbuds</strong><span data-i18n="common.products.earbuds.category">Audio</span></div>
+                  </div>
+                </td>
+                <td><span class="rank-source" data-i18n="common.products.earbuds.source">Xiaohongshu · Douyin</span></td>
+                <td class="num">332 <span data-i18n="data.unit_pcs">units</span></td>
+                <td class="num">¥36,520</td>
+                <td class="num change-up">↑ 132%</td>
+              </tr>
+              <tr>
+                <td>
+                  <div class="rank-product">
+                    <img src="assets/powerbank.svg" alt="">
+                    <div><strong data-i18n="common.products.powerbank.name">MagSafe power bank</strong><span data-i18n="common.products.powerbank.category">Phone accessories</span></div>
+                  </div>
+                </td>
+                <td><span class="rank-source" data-i18n="common.products.powerbank.source">Xiaohongshu</span></td>
+                <td class="num">286 <span data-i18n="data.unit_pcs">units</span></td>
+                <td class="num">¥22,880</td>
+                <td class="num change-up">↑ 168%</td>
+              </tr>
+              <tr>
+                <td>
+                  <div class="rank-product">
+                    <img src="assets/projector.svg" alt="">
+                    <div><strong data-i18n="common.products.projector.name">Palm projector</strong><span data-i18n="common.products.projector.category">Desk gear</span></div>
+                  </div>
+                </td>
+                <td><span class="rank-source" data-i18n="common.products.projector.source">Douyin</span></td>
+                <td class="num">198 <span data-i18n="data.unit_pcs">units</span></td>
+                <td class="num">¥27,720</td>
+                <td class="num change-up">↑ 96%</td>
+              </tr>
+              <tr>
+                <td>
+                  <div class="rank-product">
+                    <img src="assets/fan.svg" alt="">
+                    <div><strong data-i18n="common.products.fan.name">Quiet desk fan</strong><span data-i18n="common.products.fan.category">Desk gear</span></div>
+                  </div>
+                </td>
+                <td><span class="rank-source" data-i18n="common.products.fan.source">Xiaohongshu</span></td>
+                <td class="num">152 <span data-i18n="data.unit_pcs">units</span></td>
+                <td class="num">¥10,640</td>
+                <td class="num change-up">↑ 72%</td>
+              </tr>
+              <tr>
+                <td>
+                  <div class="rank-product">
+                    <img src="assets/ring.svg" alt="">
+                    <div><strong data-i18n="common.products.ring.name">Sleep-tracking ring</strong><span data-i18n="common.products.ring.category">Wearables</span></div>
+                  </div>
+                </td>
+                <td><span class="rank-source" data-i18n="common.products.ring.source">TikTok · Xiaohongshu</span></td>
+                <td class="num">82 <span data-i18n="data.unit_pcs">units</span></td>
+                <td class="num">¥15,990</td>
+                <td class="num change-up">↑ 84%</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="rankings-foot" data-i18n-html="data.rank_foot">The rest sold <strong>234 units</strong> for <strong>¥14,890</strong>. Total: 1,284 units, ¥128,640.</p>
+      </section>
+
+      <section class="section" aria-labelledby="insights-title">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow" data-i18n="data.ins_eyebrow">Three things this month taught us</p>
+            <h2 id="insights-title" data-i18n="data.ins_title">Next month, we aim better.</h2>
+            <p data-i18n="data.ins_sub">You don't need to remember these — Auto applies them next time.</p>
+          </div>
+        </div>
+
+        <div class="insight-grid">
+          <article class="insight-card">
+            <span class="insight-icon"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-spark"></use></svg></span>
+            <h3 data-i18n="data.ins1_title">Weekends sell better.</h3>
+            <p data-i18n-html="data.ins1_body">Saturday and Sunday revenue averages <b>38%</b> higher than weekdays. Ads will show up more on Friday evenings from now on.</p>
+          </article>
+          <article class="insight-card">
+            <span class="insight-icon"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-trend"></use></svg></span>
+            <h3 data-i18n="data.ins2_title">The earbuds were the surprise.</h3>
+            <p data-i18n-html="data.ins2_body">The open-ear earbuds were listed for only <b>9 days</b> yet became the month's top seller. Similar products get priority next round.</p>
+          </article>
+          <article class="insight-card">
+            <span class="insight-icon"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-heart"></use></svg></span>
+            <h3 data-i18n="data.ins3_title">Douyin customers come back.</h3>
+            <p data-i18n-html="data.ins3_body">1 in <b>5</b> Douyin Shop customers bought a second item; on Taobao it's 1 in 8.</p>
+          </article>
+        </div>
+        <p class="data-footnote" data-i18n="data.footnote">All figures are demo data used to show the page structure.</p>
+      </section>
+
+      <section class="cta-band" aria-labelledby="data-cta-title">
+        <div>
+          <p class="eyebrow" data-i18n="data.cta_eyebrow">Next month</p>
+          <h2 id="data-cta-title" data-i18n-html="data.cta_title">Add one more platform,<br class="mobile-break">one more place to sell.</h2>
+          <p data-i18n="data.cta_body">Connect the Xiaohongshu store or Instagram and trends, ads and orders will flow even smoother.</p>
+        </div>
+        <div class="cta-actions">
+          <a class="btn btn-dark" href="accounts.html" data-i18n="data.cta_btn1">Connect accounts</a>
+          <a class="btn btn-outline" href="discover.html" data-i18n="data.cta_btn2">See new opportunities</a>
+        </div>
+        <svg class="cta-waves" viewBox="0 0 380 200" aria-hidden="true">
+          <path d="M-10 140c48-31 90-31 140 0s94 31 150 0 88-31 120 0"/>
+          <path d="M-10 161c48-31 90-31 140 0s94 31 150 0 88-31 120 0"/>
+          <path d="M-10 182c48-31 90-31 140 0s94 31 150 0 88-31 120 0"/>
+        </svg>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <div>
+        <div class="footer-brand">
+          <svg class="brand-logo brand-logo-sm" aria-hidden="true"><use href="assets/icons.svg#logo"></use></svg>
+          <strong data-i18n="common.footer_tagline">Auto E-commerce · turn trends into sales, automatically</strong>
+        </div>
+        <nav class="footer-nav" aria-label="Footer navigation">
+          <a href="index.html" data-i18n="common.nav_overview">Overview</a>
+          <a href="discover.html" data-i18n="common.nav_discover">Trend Radar</a>
+          <a href="ads.html" data-i18n="common.nav_ads">Ad Studio</a>
+          <a href="accounts.html" data-i18n="common.nav_accounts">Connections</a>
+          <a href="data.html" data-i18n="common.nav_data">Monthly Data</a>
+        </nav>
+      </div>
+      <p class="footer-note" data-i18n="common.footer_note">This is a demo. Products, data, accounts and orders are examples; buttons do not perform real actions.</p>
+    </div>
+  </footer>
+
+  <script src="assets/i18n.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>

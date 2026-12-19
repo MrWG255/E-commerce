@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" role="img" aria-labelledby="earbudsTitle">
+  <title id="earbudsTitle">开放式蓝牙耳机产品插画</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#dbe7e8"/>
+      <stop offset="1" stop-color="#c5d7dc"/>
+    </linearGradient>
+    <linearGradient id="case" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fbf8ef"/>
+      <stop offset="1" stop-color="#e8e0cf"/>
+    </linearGradient>
+    <linearGradient id="bud" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#33362f"/>
+      <stop offset="1" stop-color="#171a16"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="180%">
+      <feDropShadow dx="0" dy="16" stdDeviation="15" flood-color="#26363a" flood-opacity=".2"/>
+    </filter>
+  </defs>
+  <rect width="480" height="300" fill="url(#bg)"/>
+  <circle cx="404" cy="62" r="116" fill="#eef5f3" opacity=".55"/>
+  <circle cx="78" cy="260" r="112" fill="#aec7ce" opacity=".32"/>
+  <path d="M48 92c38-30 68-39 106-41" fill="none" stroke="#ffffff" stroke-width="1.5" stroke-linecap="round" opacity=".55"/>
+  <ellipse cx="252" cy="255" rx="150" ry="18" fill="#7d9aa0" opacity=".18"/>
+
+  <g filter="url(#shadow)">
+    <rect x="274" y="74" width="136" height="155" rx="38" fill="url(#case)"/>
+    <path d="M274 137h136" stroke="#c9c1b0" stroke-width="1.6" opacity=".8"/>
+    <circle cx="342" cy="108" r="4" fill="#b8ab92"/>
+    <path d="M302 172h80" stroke="#cfc7b6" stroke-width="1.5" stroke-linecap="round" opacity=".8"/>
+  </g>
+
+  <g filter="url(#shadow)">
+    <path d="M158 176c-15-37-11-69 10-84 21-15 44-5 52 14 8 20 2 43-17 62l-30 28" fill="none" stroke="url(#bud)" stroke-width="22" stroke-linecap="round"/>
+    <rect x="113" y="139" width="69" height="55" rx="26" transform="rotate(-17 147 166)" fill="url(#bud)"/>
+    <ellipse cx="137" cy="155" rx="15" ry="10" fill="#f1e9d9" opacity=".92" transform="rotate(-17 137 155)"/>
+    <circle cx="154" cy="176" r="4" fill="#7f8b7d"/>
+    <path d="M181 111c9-5 17-3 22 4" fill="none" stroke="#e9dfcc" stroke-width="3" stroke-linecap="round" opacity=".8"/>
+  </g>
+
+  <g fill="none" stroke="#5d7a80" stroke-width="1.6" stroke-linecap="round" opacity=".55">
+    <path d="M91 154c-13 14-18 28-17 44"/>
+    <path d="M72 143c-17 20-24 40-23 62"/>
+  </g>
+  <circle cx="398" cy="221" r="5" fill="#ef8a63"/>
+  <path d="M414 191v18M405 200h18" stroke="#f7f1e6" stroke-width="1.5" stroke-linecap="round" opacity=".7"/>
+</svg>

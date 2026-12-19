@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" role="img" aria-labelledby="fanTitle">
+  <title id="fanTitle">桌面循环扇产品插画</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#efe5c9"/>
+      <stop offset="1" stop-color="#e3d3ae"/>
+    </linearGradient>
+    <linearGradient id="fan" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fbf7ea"/>
+      <stop offset="1" stop-color="#e8dfcb"/>
+    </linearGradient>
+    <linearGradient id="blade" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#92a28f"/>
+      <stop offset="1" stop-color="#667b66"/>
+    </linearGradient>
+    <filter id="shadow" x="-40%" y="-40%" width="180%" height="210%">
+      <feDropShadow dx="0" dy="18" stdDeviation="15" flood-color="#5b4e31" flood-opacity=".2"/>
+    </filter>
+  </defs>
+  <rect width="480" height="300" fill="url(#bg)"/>
+  <circle cx="393" cy="62" r="104" fill="#f8f0dd" opacity=".55"/>
+  <path d="M63 72c28-19 58-29 91-33" fill="none" stroke="#fffaf0" stroke-width="1.5" opacity=".72"/>
+  <path d="M45 233c48 16 92 19 136 16" fill="none" stroke="#b9a67e" stroke-width="1.4" opacity=".55"/>
+  <ellipse cx="251" cy="253" rx="122" ry="16" fill="#756541" opacity=".16"/>
+
+  <g filter="url(#shadow)">
+    <rect x="239" y="206" width="20" height="40" rx="8" fill="#a99c80"/>
+    <path d="M188 249h122c-8 13-22 20-61 20s-53-7-61-20z" fill="#b9ad93"/>
+    <circle cx="249" cy="151" r="91" fill="#b8b09b" opacity=".5"/>
+    <circle cx="249" cy="151" r="86" fill="url(#fan)"/>
+    <circle cx="249" cy="151" r="75" fill="#f3edde"/>
+    <g transform="rotate(12 249 151)">
+      <path d="M249 151c-33-23-35-54-8-68 26-13 51 2 50 27-2 27-22 39-42 41z" fill="url(#blade)"/>
+      <path d="M249 151c24-32 56-33 68-5 11 26-5 51-30 48-26-3-37-24-38-43z" fill="url(#blade)" opacity=".88"/>
+      <path d="M249 151c32 22 31 54 3 66-27 11-50-7-47-32 3-26 23-35 44-34z" fill="url(#blade)" opacity=".78"/>
+    </g>
+    <circle cx="249" cy="151" r="15" fill="#707f6d"/>
+    <circle cx="249" cy="151" r="6" fill="#f5efdf"/>
+    <circle cx="306" cy="209" r="5" fill="#82785f"/>
+  </g>
+
+  <g fill="none" stroke="#7d8a75" stroke-width="1.6" stroke-linecap="round" opacity=".55">
+    <path d="M94 154c15 13 24 28 27 45"/>
+    <path d="M77 170c12 12 19 26 21 41"/>
+  </g>
+  <circle cx="385" cy="177" r="5" fill="#bb7e4e"/>
+  <path d="M403 144v20M393 154h20" stroke="#fbf5e8" stroke-width="1.6" stroke-linecap="round" opacity=".8"/>
+</svg>

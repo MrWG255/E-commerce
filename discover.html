@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Trend Radar: electronics that are heating up on social media." data-i18n-attr="content:discover.meta_desc">
+  <title data-i18n="discover.title">Trend Radar · Auto E-commerce</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/styles.css">
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('autoec-theme');
+        var theme = saved === 'dark' ? 'dark' : 'light';
+        document.documentElement.dataset.theme = theme;
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="common.skip_link">Skip to content</a>
+
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="index.html" aria-label="Auto E-commerce">
+        <svg class="brand-logo" aria-hidden="true"><use href="assets/icons.svg#logo"></use></svg>
+        <span class="brand-sub">E-COMMERCE</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="index.html" data-i18n="common.nav_overview">Overview</a>
+        <a href="discover.html" aria-current="page" data-i18n="common.nav_discover">Trend Radar</a>
+        <a href="ads.html" data-i18n="common.nav_ads">Ad Studio</a>
+        <a href="accounts.html" data-i18n="common.nav_accounts">Connections</a>
+        <a href="data.html" data-i18n="common.nav_data">Monthly Data</a>
+      </nav>
+
+      <div class="header-actions">
+        <span class="demo-pill" data-i18n="common.demo_pill">Demo</span>
+        <button class="lang-toggle" type="button" data-lang-toggle aria-label="Switch language"><span data-lang-label>中文</span></button>
+        <button class="icon-button theme-toggle" type="button" data-theme-toggle aria-label="Switch to dark mode">
+          <svg class="icon icon-sun" aria-hidden="true"><use href="assets/icons.svg#i-sun"></use></svg>
+          <svg class="icon icon-moon" aria-hidden="true"><use href="assets/icons.svg#i-moon"></use></svg>
+        </button>
+        <span class="avatar" role="img" aria-label="User">A</span>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="shell">
+      <section class="page-hero" aria-labelledby="discover-title">
+        <div class="hero-main">
+          <p class="eyebrow" data-i18n="discover.hero_eyebrow">Trend Radar · Sat, Dec 12</p>
+          <h1 id="discover-title" data-i18n="discover.hero_title">These are what people are chasing today.</h1>
+          <p class="page-sub" data-i18n="discover.hero_sub">Auto read 246 discussions on social media and picked 12 electronics worth selling. Here are the 7 worth watching.</p>
+        </div>
+        <div class="page-hero-side">
+          <strong data-i18n="discover.hero_side_strong">Auto-checked every 15 minutes</strong><br>
+          <span data-i18n="discover.hero_side_note">Data on this page is for demo</span>
+        </div>
+      </section>
+
+      <section class="signal-strip" aria-label="Today's signal">
+        <div class="signal-lead">
+          <p class="eyebrow" data-i18n="discover.signal_eyebrow">Today's signal</p>
+          <h2 data-i18n="discover.signal_lead_title">First to move: the open-ear earbuds.</h2>
+          <p data-i18n="discover.signal_lead_sub">Not the cheapest, but it solves one very specific annoyance.</p>
+        </div>
+        <div class="signal-stat">
+          <span data-i18n="discover.signal1_label">Most discussed</span>
+          <strong data-i18n="common.products.earbuds.name">Open-ear earbuds</strong>
+          <em data-i18n="discover.signal1_value">+132%</em>
+        </div>
+        <div class="signal-stat">
+          <span data-i18n="discover.signal2_label">Fastest rising</span>
+          <strong data-i18n="common.products.powerbank.name">MagSafe power bank</strong>
+          <em data-i18n="discover.signal2_value">+168%</em>
+        </div>
+        <div class="signal-stat">
+          <span data-i18n="discover.signal3_label">Highest profit</span>
+          <strong data-i18n="common.products.ring.name">Sleep-tracking ring</strong>
+          <em data-i18n="discover.signal3_value">¥240</em>
+        </div>
+      </section>
+
+      <section class="spotlight" aria-labelledby="spotlight-title">
+        <div class="spotlight-copy">
+          <span class="pill pill-accent" data-i18n="discover.spot_badge">Worth watching today</span>
+          <h2 id="spotlight-title" data-i18n-html="discover.spot_title">Open-ear earbuds are leaving the niche<br>to become a commute staple.</h2>
+          <p data-i18n="discover.spot_body">In the last day people kept asking: “Do they hurt after a full day?” and “Can I still hear the train announcements?” That's exactly what they do best.</p>
+          <div class="spotlight-stats">
+            <div><span data-i18n="discover.spot_stat1_label">Heat change</span><strong class="up" data-i18n="discover.spot_stat1_value">+132%</strong></div>
+            <div><span data-i18n="discover.spot_stat2_label">Profit each</span><strong data-i18n="discover.spot_stat2_value">¥86</strong></div>
+            <div><span data-i18n="discover.spot_stat3_label">Discussions</span><strong data-i18n="discover.spot_stat3_value">2,184</strong></div>
+          </div>
+          <a class="link-arrow" href="ads.html"><span data-i18n="discover.spot_link">See the ready ads</span><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-arrow-right"></use></svg></a>
+        </div>
+        <div class="spotlight-media">
+          <span class="media-label pill" data-i18n="discover.spot_media_label">Audio</span>
+          <img src="assets/earbuds.svg" alt="Open-ear earbuds" data-i18n-attr="alt:common.products.earbuds.name">
+          <span class="ready-chip">
+            <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-check"></use></svg>
+            <span data-i18n="discover.spot_ready_chip">3 ads ready</span>
+          </span>
+        </div>
+      </section>
+
+      <div class="filter-row" aria-label="Opportunity filters">
+        <button class="filter" type="button" aria-pressed="true" data-demo data-i18n="discover.filter_all">All</button>
+        <button class="filter" type="button" aria-pressed="false" data-demo data-i18n="discover.filter_phone">Phone accessories</button>
+        <button class="filter" type="button" aria-pressed="false" data-demo data-i18n="discover.filter_audio">Audio</button>
+        <button class="filter" type="button" aria-pressed="false" data-demo data-i18n="discover.filter_wear">Wearables</button>
+        <button class="filter" type="button" aria-pressed="false" data-demo data-i18n="discover.filter_desk">Desk gear</button>
+        <span class="filter-note"><strong data-i18n="discover.filter_note_strong">7 opportunities</strong> · <span data-i18n="discover.filter_note">sorted by heat</span></span>
+      </div>
+
+      <section aria-labelledby="grid-title">
+        <h2 id="grid-title" class="sr-only" data-i18n="discover.grid_title">More electronics heating up right now</h2>
+        <div class="product-grid">
+          <article class="product-card">
+            <div class="product-media">
+              <span class="media-badge pill pill-accent" data-i18n="common.badge_surging">Surging</span>
+              <img src="assets/powerbank.svg" alt="MagSafe power bank" data-i18n-attr="alt:common.products.powerbank.name">
+              <span class="media-time" data-i18n="common.time_2h">Found 2h ago</span>
+            </div>
+            <div class="product-body">
+              <div class="product-meta"><span class="source" data-i18n="common.products.powerbank.source">Xiaohongshu</span><span data-i18n="common.products.powerbank.category">Phone accessories</span></div>
+              <h3 data-i18n="common.products.powerbank.name">MagSafe power bank</h3>
+              <p class="product-quote" data-i18n="common.products.powerbank.quote">“No cable — just snap it on and it charges” was the most-repeated line.</p>
+              <div class="product-stats">
+                <div><span data-i18n="common.stat_heat">Heat</span><strong class="up">+168%</strong></div>
+                <div><span data-i18n="common.stat_profit">~ profit each</span><strong>¥58</strong></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-media">
+              <span class="media-badge pill" data-i18n="common.badge_steady">Steady rise</span>
+              <img src="assets/projector.svg" alt="Palm projector" data-i18n-attr="alt:common.products.projector.name">
+              <span class="media-time" data-i18n="common.time_3h">Found 3h ago</span>
+            </div>
+            <div class="product-body">
+              <div class="product-meta"><span class="source" data-i18n="common.products.projector.source">Douyin</span><span data-i18n="common.products.projector.category">Desk gear</span></div>
+              <h3 data-i18n="common.products.projector.name">Palm projector</h3>
+              <p class="product-quote" data-i18n="common.products.projector.quote">A big screen in a rented room — young people love it, and it's becoming a gift too.</p>
+              <div class="product-stats">
+                <div><span data-i18n="common.stat_heat">Heat</span><strong class="up">+96%</strong></div>
+                <div><span data-i18n="common.stat_profit">~ profit each</span><strong>¥182</strong></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-media">
+              <span class="media-badge pill" data-i18n="common.badge_new">New</span>
+              <img src="assets/ring.svg" alt="Sleep-tracking ring" data-i18n-attr="alt:common.products.ring.name">
+              <span class="media-time" data-i18n="common.time_4h">Found 4h ago</span>
+            </div>
+            <div class="product-body">
+              <div class="product-meta"><span class="source" data-i18n="common.products.ring.source">TikTok · Xiaohongshu</span><span data-i18n="common.products.ring.category">Wearables</span></div>
+              <h3 data-i18n="common.products.ring.name">Sleep-tracking ring</h3>
+              <p class="product-quote" data-i18n="common.products.ring.quote">“You forget you're wearing it” — lighter than a band, it's why many people switch.</p>
+              <div class="product-stats">
+                <div><span data-i18n="common.stat_heat">Heat</span><strong class="up">+84%</strong></div>
+                <div><span data-i18n="common.stat_profit">~ profit each</span><strong>¥240</strong></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-media">
+              <span class="media-badge pill" data-i18n="common.badge_heating">Heating up</span>
+              <img src="assets/fan.svg" alt="Quiet desk fan" data-i18n-attr="alt:common.products.fan.name">
+              <span class="media-time" data-i18n="common.time_5h">Found 5h ago</span>
+            </div>
+            <div class="product-body">
+              <div class="product-meta"><span class="source" data-i18n="common.products.fan.source">Xiaohongshu</span><span data-i18n="common.products.fan.category">Desk gear</span></div>
+              <h3 data-i18n="common.products.fan.name">Quiet desk fan</h3>
+              <p class="product-quote" data-i18n="common.products.fan.quote">Quiet and gentle in the office — it covers the spot the AC misses.</p>
+              <div class="product-stats">
+                <div><span data-i18n="common.stat_heat">Heat</span><strong class="up">+72%</strong></div>
+                <div><span data-i18n="common.stat_profit">~ profit each</span><strong>¥58</strong></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-media">
+              <span class="media-badge pill" data-i18n="common.badge_niche">Niche rising</span>
+              <img src="assets/keyboard.svg" alt="Cream mechanical keyboard" data-i18n-attr="alt:common.products.keyboard.name">
+              <span class="media-time" data-i18n="common.time_6h">Found 6h ago</span>
+            </div>
+            <div class="product-body">
+              <div class="product-meta"><span class="source" data-i18n="common.products.keyboard.source">Douyin</span><span data-i18n="common.products.keyboard.category">Desk gear</span></div>
+              <h3 data-i18n="common.products.keyboard.name">Cream mechanical keyboard</h3>
+              <p class="product-quote" data-i18n="common.products.keyboard.quote">“Looks great in photos, feels great to type on” — leaving the niche for everyday desks.</p>
+              <div class="product-stats">
+                <div><span data-i18n="common.stat_heat">Heat</span><strong class="up">+61%</strong></div>
+                <div><span data-i18n="common.stat_profit">~ profit each</span><strong>¥95</strong></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-media">
+              <span class="media-badge pill" data-i18n="common.badge_overseas">Trending overseas</span>
+              <img src="assets/printer.svg" alt="Pocket photo printer" data-i18n-attr="alt:common.products.printer.name">
+              <span class="media-time" data-i18n="common.time_7h">Found 7h ago</span>
+            </div>
+            <div class="product-body">
+              <div class="product-meta"><span class="source" data-i18n="common.products.printer.source">Instagram · Xiaohongshu</span><span data-i18n="common.products.printer.category">Gifts</span></div>
+              <h3 data-i18n="common.products.printer.name">Pocket photo printer</h3>
+              <p class="product-quote" data-i18n="common.products.printer.quote">Photos on your phone become a card you can hand someone, in seconds.</p>
+              <div class="product-stats">
+                <div><span data-i18n="common.stat_heat">Heat</span><strong class="up">+55%</strong></div>
+                <div><span data-i18n="common.stat_profit">~ profit each</span><strong>¥130</strong></div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="criteria-title">
+        <div class="criteria-band">
+          <div class="criteria-intro">
+            <p class="eyebrow" data-i18n="discover.crit_eyebrow">How we pick</p>
+            <h2 id="criteria-title" data-i18n="discover.crit_title">Not every trend is worth following.</h2>
+            <p data-i18n="discover.crit_sub">These three must all hold before it reaches you.</p>
+          </div>
+          <div class="criterion">
+            <span class="criterion-no">01</span>
+            <h3 data-i18n="discover.crit1_title">People really talk about it</h3>
+            <p data-i18n="discover.crit1_body">Not one viral video — many people mentioning it again and again, across platforms.</p>
+          </div>
+          <div class="criterion">
+            <span class="criterion-no">02</span>
+            <h3 data-i18n="discover.crit2_title">The price leaves profit</h3>
+            <p data-i18n="discover.crit2_body">It sells, and it earns; every item is priced with its margin in mind.</p>
+          </div>
+          <div class="criterion">
+            <span class="criterion-no">03</span>
+            <h3 data-i18n="discover.crit3_title">The space isn't crowded yet</h3>
+            <p data-i18n="discover.crit3_body">We find things just taking off, before big brands fill them — so small stores have a shot.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="cta-band" aria-labelledby="discover-cta-title">
+        <div>
+          <p class="eyebrow" data-i18n="discover.cta_eyebrow">Next</p>
+          <h2 id="discover-cta-title" data-i18n="discover.cta_title">See a fit? Let it run.</h2>
+          <p data-i18n="discover.cta_body">Ads, listings and stock are handled from here. After the first order, this page updates itself.</p>
+        </div>
+        <div class="cta-actions">
+          <a class="btn btn-dark" href="ads.html" data-i18n="discover.cta_btn1">Go to Ad Studio</a>
+          <a class="btn btn-outline" href="accounts.html" data-i18n="discover.cta_btn2">Connect accounts first</a>
+        </div>
+        <svg class="cta-waves" viewBox="0 0 380 200" aria-hidden="true">
+          <path d="M-10 140c48-31 90-31 140 0s94 31 150 0 88-31 120 0"/>
+          <path d="M-10 161c48-31 90-31 140 0s94 31 150 0 88-31 120 0"/>
+          <path d="M-10 182c48-31 90-31 140 0s94 31 150 0 88-31 120 0"/>
+        </svg>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <div>
+        <div class="footer-brand">
+          <svg class="brand-logo brand-logo-sm" aria-hidden="true"><use href="assets/icons.svg#logo"></use></svg>
+          <strong data-i18n="common.footer_tagline">Auto E-commerce · turn trends into sales, automatically</strong>
+        </div>
+        <nav class="footer-nav" aria-label="Footer navigation">
+          <a href="index.html" data-i18n="common.nav_overview">Overview</a>
+          <a href="discover.html" data-i18n="common.nav_discover">Trend Radar</a>
+          <a href="ads.html" data-i18n="common.nav_ads">Ad Studio</a>
+          <a href="accounts.html" data-i18n="common.nav_accounts">Connections</a>
+          <a href="data.html" data-i18n="common.nav_data">Monthly Data</a>
+        </nav>
+      </div>
+      <p class="footer-note" data-i18n="common.footer_note">This is a demo. Products, data, accounts and orders are examples; buttons do not perform real actions.</p>
+    </div>
+  </footer>
+
+  <script src="assets/i18n.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>

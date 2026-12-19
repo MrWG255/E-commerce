@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Connections: link your social accounts and stores into one automatic flow." data-i18n-attr="content:accounts.meta_desc">
+  <title data-i18n="accounts.title">Connections · Auto E-commerce</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/styles.css">
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('autoec-theme');
+        var theme = saved === 'dark' ? 'dark' : 'light';
+        document.documentElement.dataset.theme = theme;
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="common.skip_link">Skip to content</a>
+
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="index.html" aria-label="Auto E-commerce">
+        <svg class="brand-logo" aria-hidden="true"><use href="assets/icons.svg#logo"></use></svg>
+        <span class="brand-sub">E-COMMERCE</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="index.html" data-i18n="common.nav_overview">Overview</a>
+        <a href="discover.html" data-i18n="common.nav_discover">Trend Radar</a>
+        <a href="ads.html" data-i18n="common.nav_ads">Ad Studio</a>
+        <a href="accounts.html" aria-current="page" data-i18n="common.nav_accounts">Connections</a>
+        <a href="data.html" data-i18n="common.nav_data">Monthly Data</a>
+      </nav>
+
+      <div class="header-actions">
+        <span class="demo-pill" data-i18n="common.demo_pill">Demo</span>
+        <button class="lang-toggle" type="button" data-lang-toggle aria-label="Switch language"><span data-lang-label>中文</span></button>
+        <button class="icon-button theme-toggle" type="button" data-theme-toggle aria-label="Switch to dark mode">
+          <svg class="icon icon-sun" aria-hidden="true"><use href="assets/icons.svg#i-sun"></use></svg>
+          <svg class="icon icon-moon" aria-hidden="true"><use href="assets/icons.svg#i-moon"></use></svg>
+        </button>
+        <span class="avatar" role="img" aria-label="User">A</span>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="shell">
+      <section class="page-hero" aria-labelledby="accounts-title">
+        <div class="hero-main">
+          <p class="eyebrow" data-i18n="accounts.hero_eyebrow">Connections · only what you allow</p>
+          <h1 id="accounts-title" data-i18n-html="accounts.hero_title">Bring your stores and social media<br class="mobile-break">into one place.</h1>
+          <p class="page-sub" data-i18n="accounts.hero_sub">Once connected, Auto can see trends, post ads and list products. What each account can do is written out clearly.</p>
+        </div>
+        <div class="page-hero-side">
+          <strong data-i18n="accounts.hero_side_strong">Free to connect · disconnect any time</strong><br>
+          <span data-i18n="accounts.hero_side_note">Account info is for demo only</span>
+        </div>
+      </section>
+
+      <section class="account-summary" aria-labelledby="summary-title">
+        <div>
+          <p class="eyebrow" data-i18n="accounts.sum_eyebrow">Connection status</p>
+          <div class="summary-title">
+            <h2 id="summary-title" data-i18n="accounts.sum_title">4 are connected.</h2>
+            <span class="status-dot" aria-hidden="true"></span>
+          </div>
+          <p data-i18n="accounts.sum_body">Two social accounts discover and promote; two stores list and collect payment. The auto flow is live and fully logged.</p>
+        </div>
+        <div class="summary-logos" aria-label="Connected: Xiaohongshu, Douyin, Taobao, Douyin Shop">
+          <span class="mini-logo tile-xhs" role="img" aria-label="Xiaohongshu">X</span>
+          <span class="mini-logo tile-douyin" role="img" aria-label="Douyin">
+            <svg class="icon" aria-hidden="true" style="width:16px;height:16px"><use href="assets/icons.svg#i-music"></use></svg>
+          </span>
+          <span class="mini-logo tile-taobao" role="img" aria-label="Taobao">T</span>
+          <span class="mini-logo tile-doudian" role="img" aria-label="Douyin Shop">D</span>
+          <span class="summary-more"><b data-i18n="accounts.sum_count">4/8</b><span data-i18n="accounts.sum_count_label">connected</span></span>
+        </div>
+      </section>
+
+      <section class="account-group" aria-labelledby="social-title">
+        <div class="account-group-head">
+          <div>
+            <h2 id="social-title" data-i18n="accounts.social_title">Social media</h2>
+            <p data-i18n="accounts.social_sub">For spotting trends and posting ads.</p>
+          </div>
+          <span class="group-count" data-i18n="accounts.social_count">2 connected · 2 to connect</span>
+        </div>
+
+        <div class="account-grid">
+          <article class="account-card is-connected">
+            <div class="account-card-top">
+              <span class="account-logo tile-xhs" role="img" aria-label="Xiaohongshu">X</span>
+              <span class="account-status connected"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-check"></use></svg><span data-i18n="accounts.status_connected">Connected</span></span>
+            </div>
+            <h3 data-i18n="accounts.name_xhs">Xiaohongshu</h3>
+            <p class="account-handle" data-i18n="accounts.handle_xhs">@autopicks · 128K followers</p>
+            <p class="account-desc" data-i18n="accounts.xhs_desc">Sees what people are discussing, and posts photo notes automatically.</p>
+            <div class="account-meta">
+              <span><span data-i18n="accounts.meta_auto">Auto can</span><strong data-i18n="accounts.xhs_meta1">Find trends · post notes</strong></span>
+              <span><span data-i18n="accounts.meta_recent">Last action</span><strong data-i18n="accounts.xhs_recent">Today 09:12</strong></span>
+            </div>
+            <div class="account-action"><button class="btn btn-quiet" type="button" data-demo data-i18n="accounts.btn_manage">Manage</button></div>
+          </article>
+
+          <article class="account-card is-connected">
+            <div class="account-card-top">
+              <span class="account-logo tile-douyin" role="img" aria-label="Douyin">
+                <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-music"></use></svg>
+              </span>
+              <span class="account-status connected"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-check"></use></svg><span data-i18n="accounts.status_connected">Connected</span></span>
+            </div>
+            <h3 data-i18n="accounts.name_douyin">Douyin</h3>
+            <p class="account-handle" data-i18n="accounts.handle_douyin">@autopicks · 84K followers</p>
+            <p class="account-desc" data-i18n="accounts.douyin_desc">Watches what's trending in video, and posts short video automatically.</p>
+            <div class="account-meta">
+              <span><span data-i18n="accounts.meta_auto">Auto can</span><strong data-i18n="accounts.douyin_meta1">Read trends · post video</strong></span>
+              <span><span data-i18n="accounts.meta_recent">Last action</span><strong data-i18n="accounts.douyin_recent">Today 09:18</strong></span>
+            </div>
+            <div class="account-action"><button class="btn btn-quiet" type="button" data-demo data-i18n="accounts.btn_manage">Manage</button></div>
+          </article>
+
+          <article class="account-card">
+            <div class="account-card-top">
+              <span class="account-logo tile-instagram" role="img" aria-label="Instagram">
+                <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-instagram"></use></svg>
+              </span>
+              <span class="account-status pending" data-i18n="accounts.status_pending">Not connected</span>
+            </div>
+            <h3 data-i18n="accounts.name_instagram">Instagram</h3>
+            <p class="account-handle" data-i18n="accounts.handle_ig">No account connected</p>
+            <p class="account-desc" data-i18n="accounts.ig_desc">See what's popular overseas and bring fresh finds back.</p>
+            <div class="account-meta">
+              <span><span data-i18n="accounts.meta_after">After connecting</span><strong data-i18n="accounts.ig_meta1">See overseas trends</strong></span>
+              <span><span data-i18n="accounts.meta_fit">Great for</span><strong data-i18n="accounts.ig_meta2">For photos and short video</strong></span>
+            </div>
+            <div class="account-action"><button class="btn btn-accent btn-small" type="button" data-demo data-i18n="accounts.btn_connect">Connect</button></div>
+          </article>
+
+          <article class="account-card">
+            <div class="account-card-top">
+              <span class="account-logo tile-tiktok" role="img" aria-label="TikTok">
+                <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-music"></use></svg>
+              </span>
+              <span class="account-status pending" data-i18n="accounts.status_pending">Not connected</span>
+            </div>
+            <h3 data-i18n="accounts.name_tiktok">TikTok</h3>
+            <p class="account-handle" data-i18n="accounts.handle_tiktok">No account connected</p>
+            <p class="account-desc" data-i18n="accounts.tiktok_desc">Overseas charts and short-video trends — don't miss the next hit.</p>
+            <div class="account-meta">
+              <span><span data-i18n="accounts.meta_after">After connecting</span><strong data-i18n="accounts.tiktok_meta1">See overseas trends</strong></span>
+              <span><span data-i18n="accounts.meta_fit">Great for</span><strong data-i18n="accounts.tiktok_meta2">For short video</strong></span>
+            </div>
+            <div class="account-action"><button class="btn btn-accent btn-small" type="button" data-demo data-i18n="accounts.btn_connect">Connect</button></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="account-group" aria-labelledby="shop-title">
+        <div class="account-group-head">
+          <div>
+            <h2 id="shop-title" data-i18n="accounts.shop_title">Selling platforms</h2>
+            <p data-i18n="accounts.shop_sub">For listing products and taking payment.</p>
+          </div>
+          <span class="group-count" data-i18n="accounts.shop_count">2 connected · 2 to connect</span>
+        </div>
+
+        <div class="account-grid">
+          <article class="account-card is-connected">
+            <div class="account-card-top">
+              <span class="account-logo tile-taobao" role="img" aria-label="Taobao">T</span>
+              <span class="account-status connected"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-check"></use></svg><span data-i18n="accounts.status_connected">Connected</span></span>
+            </div>
+            <h3 data-i18n="accounts.name_taobao">Taobao</h3>
+            <p class="account-handle" data-i18n="accounts.handle_taobao">Auto Picks · 326 products</p>
+            <p class="account-desc" data-i18n="accounts.taobao_desc">Lists new products automatically and updates stock after each sale.</p>
+            <div class="account-meta">
+              <span><span data-i18n="accounts.meta_auto">Auto can</span><strong data-i18n="accounts.taobao_meta1">List · update stock</strong></span>
+              <span><span data-i18n="accounts.meta_recent">Last action</span><strong data-i18n="accounts.taobao_recent">Today 09:26</strong></span>
+            </div>
+            <div class="account-action"><button class="btn btn-quiet" type="button" data-demo data-i18n="accounts.btn_manage">Manage</button></div>
+          </article>
+
+          <article class="account-card is-connected">
+            <div class="account-card-top">
+              <span class="account-logo tile-doudian" role="img" aria-label="Douyin Shop">D</span>
+              <span class="account-status connected"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-check"></use></svg><span data-i18n="accounts.status_connected">Connected</span></span>
+            </div>
+            <h3 data-i18n="accounts.name_doudian">Douyin Shop</h3>
+            <p class="account-handle" data-i18n="accounts.handle_doudian">Auto Picks · 128 products</p>
+            <p class="account-desc" data-i18n="accounts.doudian_desc">When a video lands, customers buy in one tap; stock updates itself.</p>
+            <div class="account-meta">
+              <span><span data-i18n="accounts.meta_auto">Auto can</span><strong data-i18n="accounts.doudian_meta1">List · update stock</strong></span>
+              <span><span data-i18n="accounts.meta_recent">Last action</span><strong data-i18n="accounts.doudian_recent">Today 09:26</strong></span>
+            </div>
+            <div class="account-action"><button class="btn btn-quiet" type="button" data-demo data-i18n="accounts.btn_manage">Manage</button></div>
+          </article>
+
+          <article class="account-card">
+            <div class="account-card-top">
+              <span class="account-logo tile-xhs-shop" role="img" aria-label="Xiaohongshu Store">S</span>
+              <span class="account-status pending" data-i18n="accounts.status_pending">Not connected</span>
+            </div>
+            <h3 data-i18n="accounts.name_xhsshop">Xiaohongshu Store</h3>
+            <p class="account-handle" data-i18n="accounts.handle_xhsshop">No store connected</p>
+            <p class="account-desc" data-i18n="accounts.xhsshop_desc">Let people who finish a note buy right beside it, no hopping around.</p>
+            <div class="account-meta">
+              <span><span data-i18n="accounts.meta_after">After connecting</span><strong data-i18n="accounts.xhsshop_meta1">List · take orders</strong></span>
+              <span><span data-i18n="accounts.meta_fit">Great for</span><strong data-i18n="accounts.xhsshop_meta2">For post-to-purchase</strong></span>
+            </div>
+            <div class="account-action"><button class="btn btn-accent btn-small" type="button" data-demo data-i18n="accounts.btn_connect">Connect</button></div>
+          </article>
+
+          <article class="account-card">
+            <div class="account-card-top">
+              <span class="account-logo tile-shopify" role="img" aria-label="Shopify">
+                <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-bag"></use></svg>
+              </span>
+              <span class="account-status pending" data-i18n="accounts.status_pending">Not connected</span>
+            </div>
+            <h3 data-i18n="accounts.name_shopify">Shopify</h3>
+            <p class="account-handle" data-i18n="accounts.handle_shopify">No store connected</p>
+            <p class="account-desc" data-i18n="accounts.shopify_desc">Sell to overseas customers — good for a small independent brand.</p>
+            <div class="account-meta">
+              <span><span data-i18n="accounts.meta_after">After connecting</span><strong data-i18n="accounts.shopify_meta1">List · take orders</strong></span>
+              <span><span data-i18n="accounts.meta_fit">Great for</span><strong data-i18n="accounts.shopify_meta2">For overseas selling</strong></span>
+            </div>
+            <div class="account-action"><button class="btn btn-accent btn-small" type="button" data-demo data-i18n="accounts.btn_connect">Connect</button></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="account-group ai-group" aria-labelledby="ai-title">
+        <div class="account-group-head">
+          <div>
+            <h2 id="ai-title" data-i18n="accounts.ai_title">AI writing accounts</h2>
+            <p data-i18n="accounts.ai_sub">Connect a model once, then use it to turn your brief into channel-ready copy.</p>
+          </div>
+          <span class="group-count" data-i18n="accounts.ai_count">0 connected · 1 to connect</span>
+        </div>
+
+        <article class="ai-connection-card" data-ai-card>
+          <div class="ai-connection-intro">
+            <div class="account-card-top">
+              <span class="account-logo tile-deepseek" role="img" aria-label="DeepSeek">DS</span>
+              <span class="account-status pending" data-ai-connection-status data-i18n="accounts.ai_status_pending">Not connected</span>
+            </div>
+            <h3 data-i18n="accounts.ai_name">DeepSeek</h3>
+            <p class="account-desc" data-i18n="accounts.ai_desc">Use DeepSeek to write more specific posts, short scripts and blogs from your campaign brief.</p>
+            <div class="ai-capability-list">
+              <span><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-check"></use></svg><span data-i18n="accounts.ai_cap1">DeepSeek Flash model</span></span>
+              <span><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-shield"></use></svg><span data-i18n="accounts.ai_cap2">Key held in memory only</span></span>
+              <span><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-wand"></use></svg><span data-i18n="accounts.ai_cap3">Used by Ad Studio drafts</span></span>
+            </div>
+          </div>
+          <form class="ai-connection-form" data-ai-connect-form>
+            <label class="field">
+              <span data-i18n="accounts.ai_key_label">DeepSeek API key</span>
+              <input type="password" name="api_key" autocomplete="off" spellcheck="false" placeholder="sk-..." maxlength="256" required data-i18n-attr="placeholder:accounts.ai_key_placeholder">
+              <small data-i18n="accounts.ai_key_hint">The key is sent to your local server for validation. It is never placed in the page or saved to browser storage.</small>
+            </label>
+            <div class="ai-form-actions">
+              <button class="btn btn-accent btn-small" type="submit" data-i18n="accounts.ai_connect_btn">Connect DeepSeek</button>
+              <button class="btn btn-quiet btn-small" type="button" data-ai-disconnect hidden data-i18n="accounts.ai_disconnect_btn">Disconnect</button>
+            </div>
+            <p class="ai-form-status" role="status" aria-live="polite" data-ai-form-status data-i18n="accounts.ai_form_idle">Enter a key to enable model-powered drafts.</p>
+          </form>
+        </article>
+      </section>
+
+      <section class="section" aria-labelledby="permission-title">
+        <div class="permission-band">
+          <div class="permission-intro">
+            <p class="eyebrow" data-i18n="accounts.perm_eyebrow">You're in charge</p>
+            <h2 id="permission-title" data-i18n="accounts.perm_title">It only does what you allow.</h2>
+            <p data-i18n="accounts.perm_sub">Connecting is not handing over your account.</p>
+          </div>
+          <div class="permission-item">
+            <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-shield"></use></svg>
+            <h3 data-i18n="accounts.perm1_title">Permissions are selectable</h3>
+            <p data-i18n="accounts.perm1_body">Grant only what you use: read data, post content, list products.</p>
+          </div>
+          <div class="permission-item">
+            <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-link"></use></svg>
+            <h3 data-i18n="accounts.perm2_title">Disconnect any time</h3>
+            <p data-i18n="accounts.perm2_body">One button and it's apart; what's already posted is still yours.</p>
+          </div>
+          <div class="permission-item">
+            <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-chart"></use></svg>
+            <h3 data-i18n="accounts.perm3_title">Every step is logged</h3>
+            <p data-i18n="accounts.perm3_body">What was posted when, and how much sold — all in the record.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="cta-band" aria-labelledby="accounts-cta-title">
+        <div>
+          <p class="eyebrow" data-i18n="accounts.cta_eyebrow">Next</p>
+          <h2 id="accounts-cta-title" data-i18n-html="accounts.cta_title">The more you connect,<br class="mobile-break">the more it can automate.</h2>
+          <p data-i18n="accounts.cta_body">Add Instagram or the Xiaohongshu store and you'll catch overseas trends and post-to-purchase orders too.</p>
+        </div>
+        <div class="cta-actions">
+          <button class="btn btn-dark" type="button" data-demo data-i18n="accounts.cta_btn1">Connect another account</button>
+          <a class="btn btn-outline" href="data.html" data-i18n="accounts.cta_btn2">See this month's results</a>
+        </div>
+        <svg class="cta-waves" viewBox="0 0 380 200" aria-hidden="true">
+          <path d="M-10 140c48-31 90-31 140 0s94 31 150 0 88-31 120 0"/>
+          <path d="M-10 161c48-31 90-31 140 0s94 31 150 0 88-31 120 0"/>
+          <path d="M-10 182c48-31 90-31 140 0s94 31 150 0 88-31 120 0"/>
+        </svg>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <div>
+        <div class="footer-brand">
+          <svg class="brand-logo brand-logo-sm" aria-hidden="true"><use href="assets/icons.svg#logo"></use></svg>
+          <strong data-i18n="common.footer_tagline">Auto E-commerce · turn trends into sales, automatically</strong>
+        </div>
+        <nav class="footer-nav" aria-label="Footer navigation">
+          <a href="index.html" data-i18n="common.nav_overview">Overview</a>
+          <a href="discover.html" data-i18n="common.nav_discover">Trend Radar</a>
+          <a href="ads.html" data-i18n="common.nav_ads">Ad Studio</a>
+          <a href="accounts.html" data-i18n="common.nav_accounts">Connections</a>
+          <a href="data.html" data-i18n="common.nav_data">Monthly Data</a>
+        </nav>
+      </div>
+      <p class="footer-note" data-i18n="common.footer_note">This is a demo. Products, data, accounts and orders are examples; buttons do not perform real actions.</p>
+    </div>
+  </footer>
+
+  <script src="assets/i18n.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Auto E-commerce: from a social trend to an ad to a sale — automatically." data-i18n-attr="content:home.meta_desc">
+  <title data-i18n="home.title">Overview · Auto E-commerce</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/styles.css">
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('autoec-theme');
+        var theme = saved === 'dark' ? 'dark' : 'light';
+        document.documentElement.dataset.theme = theme;
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="common.skip_link">Skip to content</a>
+
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="index.html" aria-label="Auto E-commerce">
+        <svg class="brand-logo" aria-hidden="true"><use href="assets/icons.svg#logo"></use></svg>
+        <span class="brand-sub">E-COMMERCE</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="index.html" aria-current="page" data-i18n="common.nav_overview">Overview</a>
+        <a href="discover.html" data-i18n="common.nav_discover">Trend Radar</a>
+        <a href="ads.html" data-i18n="common.nav_ads">Ad Studio</a>
+        <a href="accounts.html" data-i18n="common.nav_accounts">Connections</a>
+        <a href="data.html" data-i18n="common.nav_data">Monthly Data</a>
+      </nav>
+
+      <div class="header-actions">
+        <span class="demo-pill" data-i18n="common.demo_pill">Demo</span>
+        <button class="lang-toggle" type="button" data-lang-toggle aria-label="Switch language"><span data-lang-label>中文</span></button>
+        <button class="icon-button theme-toggle" type="button" data-theme-toggle aria-label="Switch to dark mode">
+          <svg class="icon icon-sun" aria-hidden="true"><use href="assets/icons.svg#i-sun"></use></svg>
+          <svg class="icon icon-moon" aria-hidden="true"><use href="assets/icons.svg#i-moon"></use></svg>
+        </button>
+        <span class="avatar" role="img" aria-label="User">A</span>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="shell">
+      <section class="home-hero" aria-labelledby="home-title">
+        <div class="hero-copy">
+          <p class="eyebrow" data-i18n="home.hero_eyebrow">From trend to sale</p>
+          <h1 id="home-title" class="display" data-i18n-html="home.hero_title">Trends surface.<br><span class="mark">Sales start running.</span></h1>
+          <p class="hero-sub" data-i18n="home.hero_sub">Auto watches social media for you, finds electronics worth selling, writes the ads, and lists them in your stores. You just watch the results.</p>
+
+          <div class="hero-actions">
+            <a class="btn btn-dark" href="discover.html">
+              <span data-i18n="home.cta_see">See today's opportunities</span>
+              <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-arrow-right"></use></svg>
+            </a>
+            <a class="btn btn-outline" href="data.html" data-i18n="home.cta_data">Open monthly data</a>
+          </div>
+
+          <div class="hero-proof" aria-label="Current status">
+            <span><i class="proof-dot" aria-hidden="true"></i><span data-i18n="home.proof_running">Auto flow running</span></span>
+            <span class="proof-sep" aria-hidden="true"></span>
+            <span data-i18n="home.proof_found">12 new opportunities today</span>
+            <span class="proof-sep" aria-hidden="true"></span>
+            <span data-i18n="home.proof_connected">4 accounts connected</span>
+          </div>
+        </div>
+
+        <aside class="radar-card" aria-label="Trend radar preview">
+          <div class="radar-card-head">
+            <div>
+              <div class="radar-title">
+                <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-radar"></use></svg>
+                <span data-i18n="home.radar_title">Trend Radar</span>
+              </div>
+              <p class="radar-sub" data-i18n="home.radar_sub">Checks the web every 15 minutes</p>
+            </div>
+            <span class="live-pill"><span class="status-dot" aria-hidden="true"></span><span data-i18n="home.radar_live">LIVE</span></span>
+          </div>
+
+          <div class="radar-scope" aria-hidden="true">
+            <div class="radar-ring r1"></div>
+            <div class="radar-ring r2"></div>
+            <div class="radar-ring r3"></div>
+            <div class="radar-axis-x"></div>
+            <div class="radar-axis-y"></div>
+            <div class="radar-sweep"></div>
+            <div class="radar-center">
+              <svg class="icon"><use href="assets/icons.svg#i-spark"></use></svg>
+            </div>
+
+            <div class="blip b1"><span class="blip-label" data-i18n-html="home.radar_blip1">Open-ear earbuds <b>+132%</b></span></div>
+            <div class="blip b2"><span class="blip-label" data-i18n-html="home.radar_blip2">MagSafe power bank <b>+168%</b></span></div>
+            <div class="blip b3"><span class="blip-label" data-i18n-html="home.radar_blip3">Palm projector <b>+96%</b></span></div>
+          </div>
+
+          <div class="radar-foot">
+            <div class="radar-stat">
+              <span data-i18n="home.radar_stat1_label">Discussions tracked</span>
+              <strong>246<em data-i18n="home.radar_stat1_unit">signals</em></strong>
+            </div>
+            <div class="radar-stat">
+              <span data-i18n="home.radar_stat2_label">Worth selling</span>
+              <strong>12<em data-i18n="home.radar_stat2_unit">picks</em></strong>
+            </div>
+            <div class="radar-stat">
+              <span data-i18n="home.radar_stat3_label">Listed today</span>
+              <strong>3<em data-i18n="home.radar_stat3_unit">items</em></strong>
+            </div>
+          </div>
+        </aside>
+      </section>
+
+      <section class="workflow-band" aria-label="Automatic workflow">
+        <article class="workflow-step">
+          <div class="workflow-step-top">
+            <span class="step-no" data-i18n="home.wf1_no">01 / See</span>
+            <span class="step-icon"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-radar"></use></svg></span>
+          </div>
+          <h3 data-i18n="home.wf1_title">Spot the trend first</h3>
+          <p data-i18n="home.wf1_body">The moment something moves on Xiaohongshu, Douyin or Instagram, it's noted and scored for whether it's worth selling.</p>
+          <span class="step-meta" data-i18n="home.wf1_meta">246 discussions tracked today</span>
+        </article>
+
+        <article class="workflow-step">
+          <div class="workflow-step-top">
+            <span class="step-no" data-i18n="home.wf2_no">02 / Make</span>
+            <span class="step-icon"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-wand"></use></svg></span>
+          </div>
+          <h3 data-i18n="home.wf2_title">Then make the ads</h3>
+          <p data-i18n="home.wf2_body">Write platform-specific copy around what people actually care about, paired with images and short video.</p>
+          <span class="step-meta" data-i18n="home.wf2_meta">A full set in 3 minutes</span>
+        </article>
+
+        <article class="workflow-step">
+          <div class="workflow-step-top">
+            <span class="step-no" data-i18n="home.wf3_no">03 / Sell</span>
+            <span class="step-icon"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-bag"></use></svg></span>
+          </div>
+          <h3 data-i18n="home.wf3_title">Finally, list and sell</h3>
+          <p data-i18n="home.wf3_body">Products appear in your stores automatically — every sale updates the count, no spreadsheets.</p>
+          <span class="step-meta" data-i18n="home.wf3_meta">Taobao, Douyin and Xiaohongshu</span>
+        </article>
+      </section>
+
+      <section class="section" aria-labelledby="opportunities-title">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow" data-i18n="home.opp_eyebrow">Today's radar</p>
+            <h2 id="opportunities-title" data-i18n="home.opp_title">Opportunities popping up today</h2>
+            <p data-i18n="home.opp_sub">Only electronics people actually talk about — and that turn a profit.</p>
+          </div>
+          <div class="section-side">
+            <a class="link-arrow" href="discover.html"><span data-i18n="home.opp_all">All opportunities</span><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-arrow-right"></use></svg></a>
+          </div>
+        </div>
+
+        <div class="product-grid">
+          <article class="product-card">
+            <div class="product-media">
+              <span class="media-badge pill pill-accent" data-i18n="common.badge_ads_ready">Ads ready</span>
+              <img src="assets/earbuds.svg" alt="Open-ear earbuds" data-i18n-attr="alt:common.products.earbuds.name">
+              <span class="media-time" data-i18n="common.time_1h">Found 1h ago</span>
+            </div>
+            <div class="product-body">
+              <div class="product-meta"><span class="source" data-i18n="common.products.earbuds.source">Xiaohongshu · Douyin</span><span data-i18n="common.products.earbuds.category">Audio</span></div>
+              <h3 data-i18n="common.products.earbuds.name">Open-ear earbuds</h3>
+              <p class="product-quote" data-i18n="common.products.earbuds.quote">The top worry: do they hurt after a full day — and can you still hear station announcements.</p>
+              <div class="product-stats">
+                <div><span data-i18n="common.stat_heat">Heat</span><strong class="up">+132%</strong></div>
+                <div><span data-i18n="common.stat_profit">~ profit each</span><strong>¥86</strong></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-media">
+              <span class="media-badge pill pill-accent" data-i18n="common.badge_fresh">Fresh</span>
+              <img src="assets/powerbank.svg" alt="MagSafe power bank" data-i18n-attr="alt:common.products.powerbank.name">
+              <span class="media-time" data-i18n="common.time_2h">Found 2h ago</span>
+            </div>
+            <div class="product-body">
+              <div class="product-meta"><span class="source" data-i18n="common.products.powerbank.source">Xiaohongshu</span><span data-i18n="common.products.powerbank.category">Phone accessories</span></div>
+              <h3 data-i18n="common.products.powerbank.name">MagSafe power bank</h3>
+              <p class="product-quote" data-i18n="common.products.powerbank.quote">“No cable — just snap it on and it charges” was the most-repeated line.</p>
+              <div class="product-stats">
+                <div><span data-i18n="common.stat_heat">Heat</span><strong class="up">+168%</strong></div>
+                <div><span data-i18n="common.stat_profit">~ profit each</span><strong>¥58</strong></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-media">
+              <span class="media-badge pill" data-i18n="common.badge_heating">Heating up</span>
+              <img src="assets/projector.svg" alt="Palm projector" data-i18n-attr="alt:common.products.projector.name">
+              <span class="media-time" data-i18n="common.time_3h">Found 3h ago</span>
+            </div>
+            <div class="product-body">
+              <div class="product-meta"><span class="source" data-i18n="common.products.projector.source">Douyin</span><span data-i18n="common.products.projector.category">Desk gear</span></div>
+              <h3 data-i18n="common.products.projector.name">Palm projector</h3>
+              <p class="product-quote" data-i18n="common.products.projector.quote">A big screen in a rented room — young people love it, and it's becoming a gift too.</p>
+              <div class="product-stats">
+                <div><span data-i18n="common.stat_heat">Heat</span><strong class="up">+96%</strong></div>
+                <div><span data-i18n="common.stat_profit">~ profit each</span><strong>¥182</strong></div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="score-title">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow" data-i18n="home.score_eyebrow">Scoreboard &amp; connections</p>
+            <h2 id="score-title" data-i18n="home.score_title">The work's done for you.</h2>
+            <p data-i18n="home.score_sub">See how the month is going, and bring in your next account.</p>
+          </div>
+        </div>
+
+        <div class="split-grid">
+          <article class="month-teaser">
+            <div>
+              <p class="eyebrow" data-i18n="home.month_eyebrow">This month · Dec 1 — Dec 12</p>
+              <span class="hero-amount">¥128,640</span>
+              <span class="hero-delta">
+                <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-trend"></use></svg>
+                <span data-i18n="home.month_delta">32.6% above last month</span>
+              </span>
+              <p class="hero-caption" data-i18n="home.month_caption">1,284 electronics found new homes.</p>
+            </div>
+            <a class="link-arrow" href="data.html"><span data-i18n="home.month_link">Open the full report</span><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-arrow-right"></use></svg></a>
+          </article>
+
+          <article class="accounts-teaser">
+            <div>
+              <div class="teaser-topline">
+                <p class="eyebrow" data-i18n="home.acc_eyebrow">Connections</p>
+                <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-link"></use></svg>
+              </div>
+              <h3 data-i18n="home.acc_title">4 accounts are connected.</h3>
+              <p data-i18n="home.acc_body">Xiaohongshu, Douyin, Taobao and Douyin Shop now run as one automatic line.</p>
+              <div class="account-logo-row" aria-label="Connected: Xiaohongshu, Douyin, Taobao, Douyin Shop">
+                <span class="mini-logo tile-xhs" role="img" aria-label="Xiaohongshu">X</span>
+                <span class="mini-logo tile-douyin" role="img" aria-label="Douyin">
+                  <svg class="icon" aria-hidden="true" style="width:15px;height:15px"><use href="assets/icons.svg#i-music"></use></svg>
+                </span>
+                <span class="mini-logo tile-taobao" role="img" aria-label="Taobao">T</span>
+                <span class="mini-logo tile-doudian" role="img" aria-label="Douyin Shop">D</span>
+              </div>
+            </div>
+            <a class="link-arrow" href="accounts.html"><span data-i18n="home.acc_link">View and manage</span><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-arrow-right"></use></svg></a>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="activity-title">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow" data-i18n="home.act_eyebrow">Automatic log</p>
+            <h2 id="activity-title" data-i18n="home.act_title">It just did these, on its own</h2>
+            <p data-i18n="home.act_sub">Every step is logged, and you can pause any time.</p>
+          </div>
+          <div class="section-side">
+            <button class="btn btn-quiet" type="button" data-demo>
+              <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-pause"></use></svg>
+              <span data-i18n="home.act_pause">Pause the auto flow</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="activity-card">
+          <div class="activity-head">
+            <strong><span class="status-dot" aria-hidden="true"></span><span data-i18n="home.act_head">Today · automatic log</span></strong>
+            <span data-i18n="home.act_head_status">All actions healthy</span>
+          </div>
+          <div class="activity-list">
+            <div class="activity-row">
+              <time class="activity-time" datetime="2026-12-12T09:12">09:12</time>
+              <span class="activity-icon"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-radar"></use></svg></span>
+              <div class="activity-copy">
+                <strong data-i18n="home.act1_strong">Found a product heating up</strong>
+                <p data-i18n="home.act1_body">“Open-ear earbuds” were discussed 2,184 times on Douyin, still climbing.</p>
+              </div>
+              <span class="pill" data-i18n="home.act_pill">Auto</span>
+            </div>
+            <div class="activity-row">
+              <time class="activity-time" datetime="2026-12-12T09:18">09:18</time>
+              <span class="activity-icon"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-wand"></use></svg></span>
+              <div class="activity-copy">
+                <strong data-i18n="home.act2_strong">Wrote three ads</strong>
+                <p data-i18n="home.act2_body">Three versions for Xiaohongshu, Douyin and the product page, with images and short video.</p>
+              </div>
+              <span class="pill" data-i18n="home.act_pill">Auto</span>
+            </div>
+            <div class="activity-row">
+              <time class="activity-time" datetime="2026-12-12T09:26">09:26</time>
+              <span class="activity-icon"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-bag"></use></svg></span>
+              <div class="activity-copy">
+                <strong data-i18n="home.act3_strong">Listed in two stores</strong>
+                <p data-i18n="home.act3_body">Buyable on Taobao and Douyin Shop; every sale updates the stock automatically.</p>
+              </div>
+              <span class="pill" data-i18n="home.act_pill">Auto</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="cta-band" aria-labelledby="home-cta-title">
+        <div>
+          <p class="eyebrow" data-i18n="home.cta_eyebrow">Next</p>
+          <h2 id="home-cta-title" data-i18n="home.cta_title">The next trend is already on its way.</h2>
+          <p data-i18n="home.cta_body">Connect your accounts and hand the rest to Auto. You can watch, edit or stop any time.</p>
+        </div>
+        <div class="cta-actions">
+          <a class="btn btn-dark" href="accounts.html" data-i18n="home.cta_btn1">Connect accounts</a>
+          <a class="btn btn-outline" href="discover.html" data-i18n="home.cta_btn2">See more opportunities</a>
+        </div>
+        <svg class="cta-waves" viewBox="0 0 380 200" aria-hidden="true">
+          <path d="M-10 140c48-31 90-31 140 0s94 31 150 0 88-31 120 0"/>
+          <path d="M-10 161c48-31 90-31 140 0s94 31 150 0 88-31 120 0"/>
+          <path d="M-10 182c48-31 90-31 140 0s94 31 150 0 88-31 120 0"/>
+        </svg>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <div>
+        <div class="footer-brand">
+          <svg class="brand-logo brand-logo-sm" aria-hidden="true"><use href="assets/icons.svg#logo"></use></svg>
+          <strong data-i18n="common.footer_tagline">Auto E-commerce · turn trends into sales, automatically</strong>
+        </div>
+        <nav class="footer-nav" aria-label="Footer navigation">
+          <a href="index.html" data-i18n="common.nav_overview">Overview</a>
+          <a href="discover.html" data-i18n="common.nav_discover">Trend Radar</a>
+          <a href="ads.html" data-i18n="common.nav_ads">Ad Studio</a>
+          <a href="accounts.html" data-i18n="common.nav_accounts">Connections</a>
+          <a href="data.html" data-i18n="common.nav_data">Monthly Data</a>
+        </nav>
+      </div>
+      <p class="footer-note" data-i18n="common.footer_note">This is a demo. Products, data, accounts and orders are examples; buttons do not perform real actions.</p>
+    </div>
+  </footer>
+
+  <script src="assets/i18n.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>
