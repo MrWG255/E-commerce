@@ -95,10 +95,10 @@
               <label class="field field-wide"><span data-i18n="ads.field_name">Product name</span><input name="name" maxlength="80" data-product-input="name" required></label>
               <label class="field"><span data-i18n="ads.field_audience">Audience</span><input name="audience" maxlength="160" data-product-input="audience" required></label>
               <label class="field"><span data-i18n="ads.field_tone">Tone</span><select name="tone" data-product-input="tone"><option value="friendly" data-i18n="ads.tone_friendly">Warm and practical</option><option value="direct" data-i18n="ads.tone_direct">Clear and direct</option><option value="professional" data-i18n="ads.tone_professional">Polished and professional</option></select></label>
-              <label class="field field-wide"><span data-i18n="ads.field_benefits">Promise and proof</span><textarea name="benefits" rows="3" maxlength="700" data-product-input="benefits" required></textarea><small data-i18n="ads.field_benefits_hint">Use concrete benefits. Avoid unsupported superlatives.</small></label>
-              <label class="field"><span data-i18n="ads.field_angle">Story angle</span><select name="angle" data-product-input="angle"><option value="problem" data-i18n="ads.angle_problem">Start with the pain point</option><option value="example" data-i18n="ads.angle_example">Show a real use case</option><option value="benefit" data-i18n="ads.angle_benefit">Lead with the outcome</option></select></label>
-              <label class="field"><span data-i18n="ads.field_experience">Voice and experience</span><select name="experience" data-product-input="experience"><option value="first_person" data-i18n="ads.experience_first_person">First-person scenario</option><option value="brand_voice" data-i18n="ads.experience_brand">Brand voice</option></select><small data-i18n="ads.field_experience_hint">The first-person option creates a proposed scenario. Verify it before publishing.</small></label>
-              <label class="field"><span data-i18n="ads.field_offer">Offer or next step</span><input name="offer" maxlength="100" data-product-input="offer"><small data-i18n="ads.field_offer_hint">Optional. Leave blank if you are still testing.</small></label>
+              <label class="field field-wide"><span data-i18n="ads.field_benefits">Promise and proof</span><textarea name="benefits" rows="3" maxlength="700" data-product-input="benefits" required></textarea><small data-i18n="ads.field_benefits_hint">Describe one task the product can do and what changes for the user.</small></label>
+              <label class="field"><span data-i18n="ads.field_angle">Story angle</span><select name="angle" data-product-input="angle"><option value="problem" data-i18n="ads.angle_problem">Start with the pain point</option><option value="example" data-i18n="ads.angle_example">Open mid-task</option><option value="benefit" data-i18n="ads.angle_benefit">Lead with the outcome</option></select></label>
+              <label class="field"><span data-i18n="ads.field_experience">Voice and experience</span><select name="experience" data-product-input="experience"><option value="first_person" data-i18n="ads.experience_first_person">First-person scenario</option><option value="brand_voice" data-i18n="ads.experience_brand">Brand voice</option></select><small data-i18n="ads.field_experience_hint">First-person stories are imagined examples. Check the details before sharing.</small></label>
+              <label class="field"><span data-i18n="ads.field_offer">Offer or next step</span><input name="offer" maxlength="100" data-product-input="offer"><small data-i18n="ads.field_offer_hint">Optional. Only the video and listing use your offer.</small></label>
             </div>
             <div class="brief-actions">
               <button class="btn btn-accent" type="submit"><span data-i18n="ads.generate_btn">Generate campaign</span><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-wand"></use></svg></button>
@@ -108,13 +108,13 @@
           </form>
 
           <div class="guardrail-row">
-            <span><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-shield"></use></svg><span data-i18n="ads.guardrail_claims">Claims stay inside your brief</span></span>
+            <span><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-shield"></use></svg><span data-i18n="ads.guardrail_claims">Posts and blogs use original wording</span></span>
             <span><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-clock"></use></svg><span data-i18n="ads.guardrail_approval">Approval required before publishing</span></span>
             <span class="ai-availability" data-ai-availability><span class="status-dot" aria-hidden="true"></span><span data-ai-label data-i18n="ads.guardrail_connect">Connect DeepSeek in Connections for model drafts</span></span>
           </div>
           <details class="prompt-preview">
             <summary><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-spark"></use></svg><span data-i18n="ads.prompt_title">See the prompt plan</span></summary>
-            <p data-i18n="ads.prompt_sub">Auto turns your brief into a focused prompt before sending it to DeepSeek.</p>
+            <p data-i18n="ads.prompt_sub">DeepSeek receives your brief as background. Posts and blogs must leave out your wording, product name and offer.</p>
             <code data-prompt-preview></code>
           </details>
         </section>
@@ -125,7 +125,7 @@
           <div>
             <p class="eyebrow" data-i18n="ads.drafts_eyebrow">Campaign drafts</p>
             <h2 id="drafts-title" data-i18n="ads.drafts_title">One brief, four useful outputs</h2>
-            <p data-i18n="ads.drafts_sub">Use the short formats for discovery and the longer format to answer the question behind the trend.</p>
+            <p data-i18n="ads.drafts_sub">Posts and blogs show a task in action. Videos and listings can include your product name and offer.</p>
           </div>
           <div class="section-side">
             <span class="pill"><span class="dot" aria-hidden="true"></span><span data-i18n="ads.drafts_pill">Editable before publish</span></span>
@@ -142,7 +142,7 @@
 
           <article class="draft-editor" data-draft-editor aria-label="Draft editor">
             <div class="draft-editor-head">
-              <div><span class="draft-format-label" data-draft-format-label>Social post</span><span class="draft-edited" data-i18n="ads.draft_edited">Draft · editable</span></div>
+              <div><span class="draft-format-label" data-draft-format-label>Social post</span><span class="draft-edited" data-draft-source>Local example · selected product</span></div>
               <button class="copy-btn" type="button" data-copy-draft><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-bookmark"></use></svg><span data-i18n="ads.copy_btn">Copy text</span></button>
             </div>
             <label class="draft-title-field"><span data-i18n="ads.draft_title_label">Title</span><input data-draft-title maxlength="140"></label>
@@ -155,7 +155,7 @@
             <h3 data-preview-title>Specific promise, clear next step</h3>
             <p data-preview-body>Good campaign copy makes the reader understand who the offer helps, what changes and what to do next.</p>
             <div class="preview-checks">
-              <span><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-check"></use></svg><span data-i18n="ads.check_audience">Names a real audience</span></span>
+              <span><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-check"></use></svg><span data-i18n="ads.check_audience">Shows a specific task</span></span>
               <span><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-check"></use></svg><span data-i18n="ads.check_claim">Uses a checkable claim</span></span>
               <span><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-check"></use></svg><span data-i18n="ads.check_action">Ends with one clear action</span></span>
             </div>

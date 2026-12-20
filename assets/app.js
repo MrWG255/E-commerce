@@ -516,6 +516,9 @@
   var bodyEl = document.querySelector('[data-draft-body]');
   var countEl = document.querySelector('[data-draft-count]');
   var formatLabel = document.querySelector('[data-draft-format-label]');
+  var sourceEl = document.querySelector('[data-draft-source]');
+  var source = 'draft_example';
+  var generateButton = form.querySelector('button[type="submit"]');
   var previewTitle = document.querySelector('[data-preview-title]');
   var previewBody = document.querySelector('[data-preview-body]');
   var previewTip = document.querySelector('[data-preview-tip]');
@@ -534,18 +537,38 @@
         name: 'FocusFlow AI meeting notes', category: 'AI productivity · SaaS',
         audience: 'Remote team leads and client-facing consultants',
         benefits: 'Turn every call into a clean recap with decisions, owners and next steps in one click.',
-        note: { title: 'My meetings finally leave a paper trail', body: 'I used to finish a client call with three tabs open and no clear next step. FocusFlow turns the conversation into a recap with decisions, owners and follow-ups before I leave the call. It feels less like more software and more like having a calm project coordinator in the room.' },
+        note: {
+          title: 'Who’s bringing the spare projector?',
+          first_person: 'Hey, welcome back! Picture me packing for a workshop. My last note says “projector sorted.” Great. Then why is the case still under my desk?',
+          brand_voice: 'You’re packing for a workshop. The last line in your notes says “projector sorted.” The case is still under your desk.',
+          body: 'Open the automatic recap and find the moment someone volunteered to bring a cable. A cable! That leaves the projector itself up for grabs.\n\nChange the line to “Cable covered. Can someone confirm who’s bringing the projector?” Try it on your last planning call and see what’s hiding behind “sorted.”'
+        },
         video: { title: 'The 15-second meeting reset', body: '00:00 [open laptop] Still rewriting meeting notes?\n00:03 [click record] FocusFlow captures the call.\n00:07 [show recap] Decisions, owners and next steps appear together.\n00:12 [send recap] Send the clean recap before the next meeting.' },
-        blog: { title: 'A simple meeting-notes workflow for busy teams', body: '## Start with the decision\nMost meeting notes fail because they collect everything and clarify nothing. Start by naming the decision the meeting needs to make.\n\n## Keep ownership visible\nA useful recap names the next step and the person who owns it. FocusFlow turns that structure into a repeatable workflow after each call.\n\n## Make the next meeting easier\nWhen the last decision and open task are easy to find, the next conversation starts with context instead of a blank page.' },
+        blog: {
+          title: 'How do you turn “green cover, Friday” into a clear print deadline?',
+          first_person: 'Imagine I’m about to send a booklet to the printer. I have a paper sample on my desk, a green pen in my hand and three words from the design call. “Green cover, Friday.” I’d nearly booked the press for Friday. Then I’d wonder what, exactly, was due.',
+          brand_voice: 'You’re about to book a press slot for a booklet. On the paper sample in front of you, someone has written “Green cover, Friday.” What exactly is due?',
+          body: '## Find the verb next to Friday\nOpen the recap generated from the design call. Look at the line about the cover proof. The designer offered to send it on Friday. The printer was still waiting for approval.\n\n## Give the proof its own line\n“Print green cover Friday” looks tidy enough to put on a calendar. It also skips the moment when someone needs to check how the ink looks on paper. A safer entry reads “Designer sends the green cover proof on Friday. Hold the print booking until the editor approves the color.”\n\n## Read it from the print shop’s side\nCould the printer take that line as permission to start? If there’s any doubt, ask the editor to confirm the approval step. A summary can surface a promise. Only the people on the call can settle an open question.\n\nTry opening the recap of your last deadline discussion. Circle the date and underline the exact thing due that day.'
+        },
         listing: { title: 'AI meeting notes that turn calls into next steps', body: 'Capture the conversation, pull out decisions and assign follow-ups from one workspace.\n\n• Transcript and recap in one place\n• Action items with owners\n• Searchable history for every client call' }
       },
       zh: {
         name: 'FocusFlow AI 会议纪要', category: 'AI 效率工具 · SaaS',
         audience: '远程团队负责人和需要面对客户的顾问',
         benefits: '一键把每次通话整理成清晰的回顾，包含决定、负责人和下一步。',
-        note: { title: '开完会，终于不会只剩一堆聊天记录', body: '以前开完客户会，我常常开着三个页面，却不知道下一步是什么。FocusFlow 会把通话整理成一份回顾，把决定、负责人和待办放在一起。它更像一个安静的项目协调员，而不是又多了一套软件。' },
+        note: {
+          title: '到底谁带投影仪？',
+          first_person: '大家好！想象一下，我正准备出门办工作坊，低头看了眼笔记，上面写着「投影搞定」。可装投影仪的箱子怎么还在我脚边？',
+          brand_voice: '出门办工作坊前，你看了眼笔记，上面写着「投影搞定」。可装投影仪的箱子还在脚边，到底谁带？',
+          body: '翻开工具整理的会后摘要，找到有人主动揽活的那句。好家伙，答应带的只有一根转接线。把群里的提醒改成「转接线有人带了，谁方便把投影仪带到现场？」这就知道还差哪一件了。\n\n试着翻翻上次筹备会的摘要，看看「搞定」两个字后面还藏着什么。'
+        },
         video: { title: '15 秒，把会议重新理顺', body: '00:00【打开电脑】还在手动整理会议纪要？\n00:03【点击记录】FocusFlow 先把通话接住。\n00:07【展示回顾】决定、负责人和下一步自动归在一起。\n00:12【发送回顾】下一场会前，先把上下文发出去。' },
-        blog: { title: '忙碌团队如何建立更轻松的会议纪要流程', body: '## 先写清楚要做什么决定\n很多会议纪要的问题，是记下了所有内容，却没有让人更清楚。先从这场会要做的决定开始。\n\n## 让负责人看得见\n有用的回顾要写清下一步和负责人。FocusFlow 把这个结构变成每次通话之后都能重复的流程。\n\n## 让下一场会更容易开始\n上一次的决定和未完成事项都能快速找到，下一场会就不必从一张白纸开始。' },
+        blog: {
+          title: '「绿封面，周五」到底是交样还是开印？',
+          first_person: '假设我正准备给一本小册子排印期。桌上摊着纸样，手里攥着绿笔，设计会的笔记只剩五个字：「绿封面，周五」。我差点就在周五那栏画个圈。可那天到底要交什么？',
+          brand_voice: '你正准备给一本小册子排印期。桌上摊着纸样，设计会的笔记只有五个字：「绿封面，周五」。周五到底要交什么？',
+          body: '## 找到跟在日期后面的动作\n打开工具整理的会后摘要，找到讨论封面打样的那一段。设计师答应周五发样张。印厂那边，还得等编辑看过颜色才能排期。\n\n## 单独给样张留一行\n如果把「周五印绿封面」填进日历，纸上油墨的颜色就没人把关了。把它拆成两句试试。「设计师周五交绿色封面样张。编辑确认纸样颜色后，再联系印厂排期。」\n\n## 站在印厂的角度读一遍\n印厂收到这段话，会不会以为已经可以开机？要是会上没说清谁来签样，就把问题留给编辑。工具能帮忙找到会上说过的话，没敲定的事还得问本人。\n\n翻开最近一次讨论交期的会后摘要，圈出日期，再给那天要交的东西画条线。'
+        },
         listing: { title: '把会议变成下一步行动的 AI 会议纪要', body: '在一个工作区里记录通话、提取决定并分配待办。\n\n• 记录与回顾放在一起\n• 每个行动项都有负责人\n• 每次客户通话都能搜索' }
       }
     },
@@ -555,18 +578,38 @@
         name: 'CreatorKit caption studio', category: 'Creator tools · SaaS',
         audience: 'Solo creators who publish three or more times a week',
         benefits: 'Turn one rough idea into platform-ready hooks, captions and a simple posting plan.',
-        note: { title: 'One idea, three posts, no blank-page panic', body: 'CreatorKit helps me start with the idea I already have, then gives it a hook, a caption and a small posting plan. I still choose the angle. The useful part is getting from “I should post this” to words I can actually edit.' },
+        note: {
+          title: 'The best line in a pottery clip might be the squeak',
+          first_person: 'Hey, welcome back! Say I’m cutting a clip of a mug coming off the wheel. My caption so far? “Another day in the studio.” Then I hear that tiny squeak as the wire cuts through the clay.',
+          brand_voice: 'Your pottery clip opens with a tiny squeak as the wire slides under the mug. Does “Another day in the studio” give anyone a reason to turn up the volume?',
+          body: 'Give the caption tool that sound to work with. From the suggested openings, pick the one that invites a listen. Trim it to “Sound on. Hear the moment the mug lets go?”\n\nTry replaying your latest clip with your eyes closed. What sound deserves the first line?'
+        },
         video: { title: 'From rough idea to ready-to-post', body: '00:00 [show notes app] Got an idea but no opening line?\n00:03 [paste a sentence] CreatorKit finds three hooks.\n00:07 [scroll captions] Pick a tone and edit the caption.\n00:12 [tap calendar] Keep the next post on your calendar.' },
-        blog: { title: 'A low-stress content workflow for solo creators', body: '## Save the raw idea\nThe first version only needs to be useful to you. Capture the observation, question or lesson before you try to make it sound polished.\n\n## Create options, then choose\nCreatorKit turns one thought into a few hooks and captions so you can compare angles instead of staring at a blank page.\n\n## Keep a small publishing rhythm\nA simple plan beats a large content calendar you never open. Pick the next useful post and give it a place on the calendar.' },
+        blog: {
+          title: 'How do you write a caption for two almost identical photos?',
+          first_person: 'Imagine I’m posting two photos of the same bowl of soup. I’ve shifted the spoon a finger’s width between shots. My draft says “A quick food styling tip.” Even I’d swipe past that.',
+          brand_voice: 'You have two photos of the same bowl of soup. The spoon moved a finger’s width between shots. Your draft says “A quick food styling tip.” How will readers know where to look?',
+          body: '## Give the writer one visible detail\nLook at the rim of the bowl. In the first frame the spoon cuts through the reflection of the window. In the second the bright curve runs all the way around. Feed that observation into the caption tool and compare the opening lines it suggests.\n\n## Leave a little puzzle\nAn opening like “Move the spoon for a cleaner reflection” gives the answer away before the second photo. Try “Can you spot where the window disappears?” Save the explanation for the next line. “Slide across and follow the white curve along the rim.”\n\n## Check the crop on a phone\nThe reflection might be easy to see on a laptop and almost invisible on a small screen. If the crop cuts off the rim, widen the frame before you post.\n\nTry this with two neighboring shots from your camera roll. Give the tool one difference a reader can actually find.'
+        },
         listing: { title: 'Caption and hook ideas for creators who publish often', body: 'Turn one rough idea into editable hooks, captions and a lightweight posting plan.\n\n• Platform-aware opening lines\n• Captions in your chosen voice\n• A simple calendar for the next post' }
       },
       zh: {
         name: 'CreatorKit 创作者文案工作台', category: '创作者工具 · SaaS',
         audience: '每周发布三次以上内容的独立创作者',
         benefits: '把一个粗略想法变成适合不同平台的开场、文案和简单排期。',
-        note: { title: '一个想法，三条内容，不再对着空白页发愁', body: 'CreatorKit 会从我已经有的想法开始，给出开场、文案和简单排期。我仍然自己决定角度。它最有用的地方，是把「我应该发这个」变成真正可以修改的文字。' },
+        note: {
+          title: '陶艺视频里，最抓耳的是那声「吱」',
+          first_person: '大家好！假设我在剪一段陶杯脱离转盘的视频，文案只写了「工作室日常」。回放时，我突然听见切泥线划过杯底，轻轻响了一声。',
+          brand_voice: '陶杯脱离转盘的那一刻，切泥线划过杯底，轻轻响了一声。只写「工作室日常」，谁会想到要打开声音？',
+          body: '把这个声音写进文案工具，看看它给出的几种开头。挑一句邀请大家仔细听的，再压短一点。「打开声音，听见杯子松开的那一声了吗？」这下，手指已经放在音量键上了。\n\n闭上眼睛听听最近拍的素材，有哪个声音值得写进第一句？'
+        },
         video: { title: '从粗略想法，到可以发布', body: '00:00【打开备忘录】有想法，却没有第一句？\n00:03【粘贴一句话】CreatorKit 给出三个开场。\n00:07【浏览文案】选一个语气，继续修改。\n00:12【点开日历】把下一条内容放进排期。' },
-        blog: { title: '独立创作者如何建立低压力的内容流程', body: '## 先保存原始想法\n第一版只要对自己有用。先把观察、问题或经验记下来，再考虑如何表达得更完整。\n\n## 先做选择，再动笔\nCreatorKit 会把一个想法变成几种开场和文案，你可以比较角度，而不是盯着空白页。\n\n## 保持一个小而稳定的节奏\n一个会真的打开的简单排期，比一份很大的内容日历更有用。' },
+        blog: {
+          title: '两张几乎一样的照片，怎么写出让人想滑到下一张的文案？',
+          first_person: '假设我要发两张汤碗的照片。两次按下快门之间，我只把勺子挪了一指宽。开头写着「分享一个美食摄影技巧」。换成我，看到这句大概也就划走了。',
+          brand_voice: '你拍了两张汤碗的照片，只把勺子挪了一指宽。开头写着「分享一个美食摄影技巧」。读者该往哪里看？',
+          body: '## 先找出画面里看得见的变化\n沿着碗沿看一圈。第一张里，勺柄把窗户的倒影截成两段。第二张里，那道白色的弧线连起来了。把这个观察交给文案工具，看看它给出哪些开头。\n\n## 把答案留到第二张\n「挪动勺子，让倒影更完整」一上来就揭了底。试着改成「能找到窗户消失在哪儿了吗？」接着再给一点提示。「往左滑，顺着碗沿那道白光看一圈。」读者这下有了想找的东西。\n\n## 在手机上看一遍裁切效果\n电脑上清清楚楚的反光，缩到手机上可能只剩一条细线。如果画面裁掉了碗沿，就先把取景放宽一点。\n\n打开相册挑两张连拍，找一处读者能看见的变化，交给工具试着写个开头。'
+        },
         listing: { title: '为高频发布的创作者准备的开场与文案', body: '把一个粗略想法变成可以修改的开场、文案和轻量排期。\n\n• 适合不同平台的开场\n• 保留你语气的文案\n• 下一条内容的简单日历' }
       }
     },
@@ -576,18 +619,38 @@
         name: 'SupportPilot helpdesk assistant', category: 'Customer support · SaaS',
         audience: 'Small online stores answering the same questions every day',
         benefits: 'Draft consistent replies from your help center and route the questions that need a human.',
-        note: { title: 'The repeat questions finally have a first stop', body: 'Our small store gets the same delivery and setup questions every day. SupportPilot drafts a reply from our help center, then leaves the unusual cases for a person. We spend less time retyping the basics and more time on the customers who need judgment.' },
+        note: {
+          title: 'The download link works. The file is still missing.',
+          first_person: 'Hi again! Imagine I’m answering a message about a missing sewing pattern. I’m halfway through a reply about expired links when I spot the last sentence. “I can see the folder on my phone.”',
+          brand_voice: 'A shopper writes that a sewing pattern is missing. Just before sending instructions for an expired link, you spot the last sentence. “I can see the folder on my phone.”',
+          body: 'Pull up the support assistant’s draft from the shop guide. Skip the paragraph about getting another link. Lead with “Open the folder and tap the file marked A4 to print at home.” Check that filename against the actual pack first.\n\nTry drafting a reply to one old ticket. Which sentence changes the answer?'
+        },
         video: { title: 'A calmer first reply', body: '00:00 [inbox fills] Same customer question again?\n00:03 [open answer] SupportPilot finds the help-center answer.\n00:07 [review draft] Check the tone before it goes out.\n00:12 [route case] Send the edge cases to a person.' },
-        blog: { title: 'How a small shop can handle repeat support questions', body: '## Separate repeatable from sensitive\nShipping updates and setup questions often have a stable answer. Refunds, exceptions and frustrated customers deserve a human review.\n\n## Start with your own help center\nSupportPilot uses the answers you already trust, which makes the first draft easier to check.\n\n## Keep the handoff visible\nAutomation works best when the customer can reach a person and the team can see why a conversation was routed.' },
+        blog: {
+          title: 'How do you answer a missing receipt request when the email is wrong?',
+          first_person: 'Picture me closing up a digital print shop for the evening. One last message lands. “Can you resend my receipt? I typed the wrong address.” My finger would hover over the usual resend reply. Where would that receipt actually go?',
+          brand_voice: 'It’s closing time at a digital print shop. A message lands. “Can you resend my receipt? I typed the wrong address.” Where would the usual resend button send it?',
+          body: '## Separate the two requests\nAsk the support assistant for a draft based on the shop guide. A standard answer might read “Open your order and choose Resend receipt.” That would send another copy to the address already on file.\n\n## Rewrite the first line\nThe buyer needs to know someone noticed the typo. Try “Thanks for flagging the address. A member of the shop team will check the order with you before sending another copy.” Leave the address itself out of the reply.\n\n## Give the next person a useful note\nRoute the conversation for review with a short internal note. “Possible typo at checkout. Verify the buyer before resending.” Check the shop’s verification procedure before promising a fix or a time.\n\nTry running an old receipt question through the assistant. Add a typo to the scenario and see where you’d hand it over.'
+        },
         listing: { title: 'A helpdesk assistant for faster, more consistent replies', body: 'Draft answers from your help center and route the questions that need a human review.\n\n• Uses your existing support content\n• Keeps a review step before sending\n• Routes exceptions to your team' }
       },
       zh: {
         name: 'SupportPilot 客服助手', category: '客户支持 · SaaS',
         audience: '每天都要回答重复问题的小型网店',
         benefits: '根据帮助中心起草一致的回复，再把需要人工判断的问题交给团队。',
-        note: { title: '那些重复问题，终于有了第一站', body: '我们的小店每天都会遇到相同的物流和使用问题。SupportPilot 会根据帮助中心先起草回复，再把特殊情况交给人工处理。我们少花时间重复打字，把更多时间留给真正需要判断的客户。' },
+        note: {
+          title: '下载链接没坏，纸样去哪儿了？',
+          first_person: '大家好！假设我在回复一条消息，有位买家找不到刚买的缝纫纸样。我写了一半怎么重新下载，突然看见最后一句：「手机里能看到文件夹。」',
+          brand_voice: '买家找不到刚买的缝纫纸样。你正要发一段重新下载的说明，忽然看到最后一句：「手机里能看到文件夹。」',
+          body: '打开客服助手根据店铺指南写的草稿，把申请新链接那段删掉。先核对压缩包里的文件名，再把第一句改成「点开文件夹，选标着 A4 的文件，就能在家打印了。」\n\n找一条旧咨询让助手写个回复，看看哪句话会让你换个答法。'
+        },
         video: { title: '让第一条回复更从容', body: '00:00【收件箱变满】又是同一个客户问题？\n00:03【打开答案】SupportPilot 找到帮助中心的说法。\n00:07【检查草稿】发出去之前，先看一眼语气。\n00:12【分配问题】特殊情况交给人工处理。' },
-        blog: { title: '小店如何处理每天都会出现的重复客服问题', body: '## 先分清可重复和敏感问题\n物流进度和使用方法通常有固定答案。退款、例外情况和不满意的客户，则应该保留人工检查。\n\n## 从自己的帮助中心开始\nSupportPilot 使用你已经认可的答案，第一版回复更容易核对。\n\n## 让交接过程清楚可见\n自动化最适合的状态，是客户随时能找到人工，团队也知道为什么问题被分配过来。' },
+        blog: {
+          title: '买家填错了邮箱，想补发收据，该怎么回？',
+          first_person: '想象一下，我正要给卖电子版画的小店打烊，突然弹出一条消息。「收据能再发一次吗？邮箱好像填错了。」我的手指都快点上常用回复了。等等，重新发一次，收据会到谁手里？',
+          brand_voice: '电子版画小店快打烊时，弹出一条消息。「收据能再发一次吗？邮箱好像填错了。」如果直接点重发，收据会到谁手里？',
+          body: '## 先拆开消息里的两个请求\n让客服助手参考店铺指南写一份草稿。常规答法可能是「打开订单，选择重新发送收据」。可这样一来，收据还会寄到原先填错的邮箱。\n\n## 第一句先回应邮箱问题\n买家最想确认的是店里有没有留意到地址有误。可以改成「谢谢你提醒。店员会先和你核对订单，再安排补发收据。」回复里也不用写出完整邮箱。\n\n## 给接手的同事留一句话\n把对话转给店员，附上一句内部备注。「结账时可能填错邮箱，补发前请先核对买家身份。」查过店里的核对流程，再决定能否承诺处理时间。\n\n拿一条以往的收据咨询让助手试写一次，再加上填错邮箱这个细节，看看你会在哪一步转给同事。'
+        },
         listing: { title: '让回复更快、更一致的客服助手', body: '根据帮助中心起草回复，把需要人工判断的问题交给团队。\n\n• 使用你已有的客服内容\n• 发送前保留检查步骤\n• 特殊情况自动分配给团队' }
       }
     }
@@ -595,27 +658,19 @@
 
   function currentCampaign() { return campaigns[currentId]; }
   function currentCopy() { return currentCampaign()[locale === 'zh-cn' ? 'zh' : 'en']; }
-  function translate(key) {
-    return window.I18N && window.I18N.t ? window.I18N.t('ads.' + key) : key;
+  function translate(key, params) {
+    return window.I18N && window.I18N.t ? window.I18N.t('ads.' + key, params) : key;
   }
   function setStatus(key) {
     if (statusEl) statusEl.textContent = translate(key);
   }
   function renderPromptPlan() {
     if (!promptPreview) return;
-    var brief = getBrief();
-    var language = locale === 'zh-cn' ? '简体中文' : 'English';
-    var angle = locale === 'zh-cn'
-      ? ({ problem: '痛点', example: '真实用法', benefit: '结果' }[brief.angle] || brief.angle)
-      : ({ problem: 'pain point', example: 'use case', benefit: 'outcome' }[brief.angle] || brief.angle);
-    var promise = (brief.benefits || (locale === 'zh-cn' ? '待补充' : 'add a concrete promise')).replace(/[。.]$/, '');
-    var voice = brief.experience === 'first_person'
-      ? (locale === 'zh-cn' ? '第一人称拟定场景' : 'proposed first-person scenario')
-      : (locale === 'zh-cn' ? '品牌口吻' : 'brand voice');
-    var plan = locale === 'zh-cn'
-      ? '为' + (brief.audience || '目标人群') + '，用' + voice + '，从' + angle + '切入。产品承诺：' + promise + '。输出帖子、短视频、SEO 博客和商品页，语言为' + language + '。'
-      : 'For ' + (brief.audience || 'the target audience') + ', use a ' + voice + ' and lead with the ' + angle + ' angle. Promise: ' + promise + '. Produce a social post, short video, SEO blog and product listing in ' + language + '.';
-    promptPreview.textContent = plan;
+    promptPreview.textContent = translate('prompt_plan', {
+      tone: toneInput.selectedOptions[0].textContent,
+      angle: angleInput.selectedOptions[0].textContent,
+      voice: translate(experienceInput.value === 'first_person' ? 'prompt_first_person' : 'prompt_brand')
+    });
   }
   function getBrief() {
     return {
@@ -640,6 +695,7 @@
     offerInput.value = '';
     experienceInput.value = 'first_person';
     dirty = false;
+    renderPromptPlan();
   }
   function iconMarkup(icon) {
     return '<svg class="icon" aria-hidden="true"><use href="assets/icons.svg#' + icon + '"></use></svg>';
@@ -678,7 +734,11 @@
     productName.textContent = copy.name;
     productCategory.textContent = copy.category;
     productSignal.textContent = c.signal + (locale === 'zh-cn' ? ' 趋势信号' : ' signal');
-    renderPromptPlan();
+  }
+  // Local stories use only the selected example and voice, never free-text fields.
+  function exampleStory(format) {
+    var story = currentCopy()[format];
+    return { title: story.title, body: story[experienceInput.value] + '\n\n' + story.body };
   }
   function buildLocalDrafts() {
     var b = getBrief();
@@ -690,25 +750,28 @@
     var firstPerson = b.experience === 'first_person';
     if (locale === 'zh-cn') {
       return {
-        note: { title: firstPerson ? '欢迎来到我的频道：最近试到一个很实用的工具' : firstAudience + '，可以这样少走一步', body: firstPerson ? '欢迎来到我的频道。最近我试了试' + name + '，它刚好解决了' + firstAudience + '常遇到的一个卡点。' + benefits + ' 这是一段给你参考的使用场景，具体体验还是建议你亲自试试看。' + (offer || '如果你也遇到这个问题，可以先试一遍。') : firstAudience + ' 经常会遇到同一个卡点。' + name + ' 把流程收在一个地方，让你更快看到下一步。' + benefits + ' ' + (offer || '先用一个真实场景试一遍，看看它能不能省下一步。') },
+        note: exampleStory('note'),
         video: { title: '15 秒讲清楚：' + name, body: (firstPerson ? '00:00【打开镜头】欢迎来到我的频道，最近我试了一个工具。' : '00:00【问题出现】还在为同一个问题反复返工？') + '\n00:03【打开产品】' + name + ' 先把流程接住。\n00:07【展示结果】' + benefits + '\n00:12【下一步】' + (offer || '从一个真实场景开始试试。') },
-        blog: { title: '如何让' + firstAudience + '少一点重复工作', body: '## 先找到最费时间的一步\n很多流程并不是太复杂，而是同一个小问题每天出现。先把这一步写清楚，再决定要不要自动化。\n\n## 让工具服务于流程\n' + name + ' 的重点不是增加一个后台，而是' + benefits + '\n\n## 用一个场景验证\n从一个真实任务开始，记录节省的时间和交接是否更清楚，再决定下一步。' },
+        blog: exampleStory('blog'),
         listing: { title: name + '｜给' + firstAudience + '的实用工具', body: benefits + '\n\n• 适合' + audience + '\n• 把重复步骤收在一个工作区\n• 发布前保留人工检查\n\n' + (offer || '先从一个真实场景开始测试') }
       };
     }
     return {
-      note: { title: firstPerson ? 'Welcome to my channel: I found a useful new tool' : firstAudience + ', a cleaner way to get unstuck', body: firstPerson ? 'Welcome to my channel. I recently tried ' + name + ' because ' + firstAudience.toLowerCase() + ' kept hitting the same bottleneck. ' + benefits + ' This is a proposed use scenario, so check the details against your own experience before publishing. ' + (offer || 'If that sounds familiar, give it a try.') : firstAudience + ' often loses time at the same small bottleneck. ' + name + ' keeps the workflow in one place so the next step is easier to see. ' + benefits + ' ' + (offer || 'Start with one real use case and see if it removes a step.') },
+      note: exampleStory('note'),
       video: { title: 'A 15-second look at ' + name, body: (firstPerson ? '00:00 [open camera] Welcome to my channel. I found a tool worth showing you.' : '00:00 [show the problem] Still repeating the same small task?') + '\n00:03 [open product] ' + name + ' gives the workflow a clear first step.\n00:07 [show result] ' + benefits + '\n00:12 [show next step] ' + (offer || 'Try it with one real use case.') },
-      blog: { title: 'How ' + firstAudience + ' can remove one repeated task', body: '## Find the bottleneck first\nA workflow does not need to be complicated to waste time. Start with the small problem that appears every day.\n\n## Let the tool support the workflow\n' + name + ' is useful when it helps you ' + benefits.charAt(0).toLowerCase() + benefits.slice(1) + '\n\n## Test one real use case\nTrack whether the handoff is clearer and the repeated step is shorter before you expand the process.' },
+      blog: exampleStory('blog'),
       listing: { title: name + ' | A practical tool for ' + firstAudience, body: benefits + '\n\n• Built for ' + audience + '\n• Keeps the repeated workflow in one place\n• Leaves a review step before anything goes out\n\n' + (offer || 'Start with one real use case') }
     };
   }
   function loadDrafts(force) {
-    var c = currentCampaign();
-    var copy = currentCopy();
-    if (force || !drafts[currentId]) drafts[currentId] = JSON.parse(JSON.stringify(copy));
-    if (!drafts[currentId].note || force) drafts[currentId] = JSON.parse(JSON.stringify(copy));
-    if (force) drafts[currentId] = JSON.parse(JSON.stringify(copy));
+    if (force || !drafts[currentId]) {
+      var copy = currentCopy();
+      drafts[currentId] = {
+        note: exampleStory('note'), blog: exampleStory('blog'),
+        video: Object.assign({}, copy.video), listing: Object.assign({}, copy.listing)
+      };
+      source = 'draft_example';
+    }
     renderDraft();
   }
   function renderDraft() {
@@ -717,15 +780,22 @@
     titleEl.value = draft.title;
     bodyEl.value = draft.body;
     formatLabel.textContent = translate('format_' + currentFormat);
+    sourceEl.textContent = translate(source === 'draft_local' && (currentFormat === 'note' || currentFormat === 'blog')
+      ? 'draft_example' : source);
     countEl.textContent = bodyEl.value.length + (locale === 'zh-cn' ? ' 个字符' : ' characters');
     var tips = {
       note: locale === 'zh-cn' ? '第一句话尽量贴近客户正在遇到的问题。' : 'Keep the first sentence close to the customer’s problem.',
       video: locale === 'zh-cn' ? '每个镜头只保留一个动作，口播会更自然。' : 'Give each shot one job so the voiceover stays natural.',
-      blog: locale === 'zh-cn' ? '用小标题回答问题，读者更容易继续看下去。' : 'Use subheads to answer questions and keep the reader moving.',
+      blog: translate('blog_tip'),
       listing: locale === 'zh-cn' ? '把卖点写成结果，再补充具体功能。' : 'Lead with the outcome, then add the concrete feature.'
     };
-    previewTitle.textContent = currentFormat === 'note' ? (locale === 'zh-cn' ? '像真实的人在分享' : 'Feels like a real recommendation') : currentFormat === 'video' ? (locale === 'zh-cn' ? '每一秒都有任务' : 'Every second has a job') : currentFormat === 'blog' ? (locale === 'zh-cn' ? '回答问题，而不是堆功能' : 'Answers the question behind the trend') : (locale === 'zh-cn' ? '清楚、具体、方便检查' : 'Clear, specific and easy to verify');
-    previewBody.textContent = locale === 'zh-cn' ? '先说清楚谁遇到了什么问题，再让产品承担一个具体的角色。' : 'Name the problem first, then give the product one clear job to do.';
+    if (currentFormat === 'note' || currentFormat === 'blog') {
+      previewTitle.textContent = translate('review_story');
+      previewBody.textContent = translate('review_story_body');
+    } else {
+      previewTitle.textContent = currentFormat === 'video' ? (locale === 'zh-cn' ? '每一秒都有任务' : 'Every second has a job') : (locale === 'zh-cn' ? '清楚、具体、方便检查' : 'Clear, specific and easy to verify');
+      previewBody.textContent = locale === 'zh-cn' ? '先说清楚谁遇到了什么问题，再让产品承担一个具体的角色。' : 'Name the problem first, then give the product one clear job to do.';
+    }
     previewTip.textContent = tips[currentFormat];
   }
   function setFormat(format) {
@@ -741,49 +811,50 @@
     });
     renderDraft();
   }
-  function generateLocal() {
-    drafts[currentId] = buildLocalDrafts();
-    currentFormat = 'note';
+  function showGenerated(result, origin, status) {
+    drafts[currentId] = result;
+    source = origin;
     dirty = false;
     renderDraft();
-    setStatus('status_generated');
+    setStatus(status);
     document.querySelector('.drafts-section').scrollIntoView({ behavior: 'smooth', block: 'start' });
   }
-  function generateWithServer() {
-    var brief = getBrief();
-    setStatus('brief_status');
-    statusEl.textContent = locale === 'zh-cn' ? '正在检查 DeepSeek 连接…' : 'Checking the DeepSeek connection…';
-    fetch('/api/ai/status')
-      .then(function (response) { if (!response.ok) throw new Error('status failed'); return response.json(); })
-      .then(function (connection) {
-        if (!connection.connected) {
-          generateLocal();
-          setStatus('status_connect_ai');
-          return null;
-        }
-        statusEl.textContent = locale === 'zh-cn' ? '正在请求 DeepSeek 草稿…' : 'Requesting DeepSeek drafts…';
-        return fetch('/api/generate', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(brief) })
-          .then(function (response) { if (!response.ok) throw new Error('generation failed'); return response.json(); });
-      })
-      .then(function (result) {
-        if (!result) return;
-        var offer = getBrief().offer;
-        if (offer) {
-          Object.keys(result).forEach(function (format) {
-            result[format].body += '\n\n' + (locale === 'zh-cn' ? '下一步：' : 'Next step: ') + offer;
-          });
-        }
-        drafts[currentId] = result;
-        dirty = false;
-        currentFormat = 'note';
-        renderDraft();
-        setStatus('status_ai');
-        document.querySelector('.drafts-section').scrollIntoView({ behavior: 'smooth', block: 'start' });
-      })
-      .catch(function () {
-        generateLocal();
-        setStatus('status_ai_unavailable');
+  async function generateWithServer() {
+    if (generateButton.disabled) return;
+    var id = currentId;
+    var previous = drafts[id];
+    var body = JSON.stringify(getBrief());
+    function stillCurrent() {
+      return currentId === id && drafts[id] === previous && JSON.stringify(getBrief()) === body;
+    }
+    generateButton.disabled = true;
+    setStatus('status_checking');
+    try {
+      var connected = await refreshAIStatus();
+      if (!stillCurrent()) return;
+      if (!connected) {
+        showGenerated(buildLocalDrafts(), 'draft_local', 'status_connect_ai');
+        return;
+      }
+      setStatus('status_writing');
+      var response = await fetch('/api/generate', {
+        method: 'POST', headers: { 'Content-Type': 'application/json' }, body: body
       });
+      var result = await response.json();
+      if (!stillCurrent()) return;
+      if (!response.ok) {
+        if (result.error === 'brief_echo') setStatus('status_brief_echo');
+        else if (result.error === 'missing_voice') setStatus('status_missing_voice');
+        else setStatus('status_ai_unavailable');
+        return;
+      }
+      showGenerated(result, 'draft_ai', 'status_ai');
+    } catch (error) {
+      if (stillCurrent()) setStatus('status_ai_unavailable');
+    } finally {
+      generateButton.disabled = false;
+      if (currentId === id && drafts[id] === previous && !stillCurrent()) setStatus('status_changed');
+    }
   }
   function setAIAvailability(connected) {
     if (!aiAvailability) return;
@@ -791,15 +862,21 @@
     var label = aiAvailability.querySelector('[data-ai-label]');
     if (label) label.textContent = translate(connected ? 'guardrail_ai' : 'guardrail_connect');
   }
-  function refreshAIStatus() {
-    fetch('/api/ai/status')
-      .then(function (response) { if (!response.ok) throw new Error('status failed'); return response.json(); })
-      .then(function (status) { setAIAvailability(status.connected); })
-      .catch(function () { setAIAvailability(false); });
+  async function refreshAIStatus() {
+    var connected = false;
+    try {
+      var response = await fetch('/api/ai/status');
+      if (response.ok) connected = (await response.json()).connected;
+    } catch (error) { /* Static demo without a local server. */ }
+    setAIAvailability(connected);
+    return connected;
   }
   form.addEventListener('input', function () { dirty = true; renderPromptPlan(); });
   form.addEventListener('submit', function (event) { event.preventDefault(); generateWithServer(); });
-  document.querySelector('[data-load-example]').addEventListener('click', function () { fillBrief(true); generateLocal(); });
+  document.querySelector('[data-load-example]').addEventListener('click', function () {
+    fillBrief(true);
+    showGenerated(buildLocalDrafts(), 'draft_local', 'status_generated');
+  });
   document.querySelectorAll('[data-draft-tab]').forEach(function (tab) { tab.addEventListener('click', function () { setFormat(tab.getAttribute('data-draft-tab')); }); });
   titleEl.addEventListener('input', function () { drafts[currentId][currentFormat].title = titleEl.value; });
   bodyEl.addEventListener('input', function () {
@@ -815,30 +892,27 @@
     try { localStorage.setItem('autoec-draft-' + currentId, JSON.stringify(drafts[currentId])); } catch (e) {}
     setStatus('status_saved');
   });
-  window.addEventListener('i18n:applied', function () {
+  function initializeStudio() {
     locale = window.I18N.lang;
     renderList();
     updateBriefProduct();
     if (!dirty) {
       fillBrief(true);
-      drafts[currentId] = JSON.parse(JSON.stringify(currentCopy()));
+      var saved = null;
+      try { saved = JSON.parse(localStorage.getItem('autoec-draft-' + currentId)); } catch (e) {}
+      if (saved) {
+        drafts[currentId] = saved;
+        source = 'draft_edited';
+      }
+      loadDrafts(!saved);
+    } else {
+      renderPromptPlan();
+      renderDraft();
     }
-    renderDraft();
     refreshAIStatus();
-  });
-  refreshAIStatus();
-  window.setTimeout(function () {
-    locale = window.I18N.lang || 'en-us';
-    var saved = null;
-    try { saved = localStorage.getItem('autoec-draft-' + currentId); } catch (e) {}
-    fillBrief(true);
-    renderList();
-    updateBriefProduct();
-    if (saved) {
-      try { drafts[currentId] = JSON.parse(saved); } catch (e) {}
-    }
-    loadDrafts(false);
-  }, 10);
+  }
+  window.addEventListener('i18n:ready', initializeStudio);
+  if (window.I18N.ready) initializeStudio();
 })();
 
 /* ---------- DeepSeek connection ---------- */
